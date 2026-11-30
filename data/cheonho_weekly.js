@@ -1,9 +1,9 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-11-27 13:35",
-  "weekLabel": "2026년 11월 27일",
+  "generatedAt": "2026-11-30 12:44",
+  "weekLabel": "2026년 11월 30일",
   "capEok": 5.0,
-  "dataUpdated": "2026-11-27 13:34",
+  "dataUpdated": "2026-11-30 12:44",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
   "byeollaeFit": 8,
@@ -162,15 +162,15 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 8.0,
       "gapMedEok": 3.2,
       "gapFit": 20,
-      "count": 812
+      "count": 827
     },
     {
       "group": "강동",
       "regulated": true,
-      "saleMedEok": 13.7,
+      "saleMedEok": 13.6,
       "gapMedEok": 8.0,
       "gapFit": 6,
-      "count": 479
+      "count": 497
     },
     {
       "group": "송파",
@@ -178,7 +178,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 19.5,
       "gapMedEok": 12.7,
       "gapFit": 2,
-      "count": 462
+      "count": 469
     },
     {
       "group": "성남",
@@ -186,7 +186,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 10.7,
       "gapMedEok": 5.2,
       "gapFit": 20,
-      "count": 482
+      "count": 481
     },
     {
       "group": "분당",
@@ -194,7 +194,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 15.6,
       "gapMedEok": 9.6,
       "gapFit": 0,
-      "count": 447
+      "count": 465
     }
   ]
 };
