@@ -1,12 +1,12 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-11-30 12:44",
-  "weekLabel": "2026년 11월 30일",
+  "generatedAt": "2026-12-01 20:16",
+  "weekLabel": "2026년 12월 1일",
   "capEok": 5.0,
-  "dataUpdated": "2026-11-30 12:44",
+  "dataUpdated": "2026-12-01 20:16",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
-  "byeollaeFit": 8,
+  "byeollaeFit": 7,
   "picks": [
     {
       "region": "남양주",
@@ -16,7 +16,7 @@ window.CHEONHO_WEEKLY = {
       "floor": 17,
       "buildYear": 2019,
       "priceEok": 5.3,
-      "jeonseEok": 5.5,
+      "jeonseEok": 5.6,
       "gapEok": -0.2,
       "st": "다산역",
       "min": 15,
@@ -46,23 +46,8 @@ window.CHEONHO_WEEKLY = {
       "floor": 24,
       "buildYear": 2005,
       "priceEok": 4.5,
-      "jeonseEok": 4.6,
-      "gapEok": -0.2,
-      "st": "다산역",
-      "min": 15,
-      "terr": "평지",
-      "strategy": "전세끼고"
-    },
-    {
-      "region": "남양주",
-      "apt": "동원베네스트",
-      "umd": "다산동",
-      "areaM2": 84.95,
-      "floor": 12,
-      "buildYear": 2005,
-      "priceEok": 5.4,
-      "jeonseEok": 5.0,
-      "gapEok": 0.4,
+      "jeonseEok": 5.1,
+      "gapEok": -0.6,
       "st": "다산역",
       "min": 15,
       "terr": "평지",
@@ -91,8 +76,8 @@ window.CHEONHO_WEEKLY = {
       "floor": 13,
       "buildYear": 1999,
       "priceEok": 4.7,
-      "jeonseEok": 1.7,
-      "gapEok": 3.0,
+      "jeonseEok": 1.6,
+      "gapEok": 3.1,
       "st": "다산역",
       "min": 15,
       "terr": "평지",
@@ -102,12 +87,12 @@ window.CHEONHO_WEEKLY = {
       "region": "구리",
       "apt": "원일(552)",
       "umd": "수택동",
-      "areaM2": 57.15,
-      "floor": 4,
+      "areaM2": 55.26,
+      "floor": 1,
       "buildYear": 1989,
-      "priceEok": 4.0,
+      "priceEok": 4.8,
       "jeonseEok": 2.2,
-      "gapEok": 1.8,
+      "gapEok": 2.6,
       "st": "구리역",
       "min": 12,
       "terr": "평지",
@@ -121,8 +106,8 @@ window.CHEONHO_WEEKLY = {
       "floor": 2,
       "buildYear": 1988,
       "priceEok": 4.2,
-      "jeonseEok": 1.5,
-      "gapEok": 2.7,
+      "jeonseEok": 1.4,
+      "gapEok": 2.8,
       "st": "다산역",
       "min": 15,
       "terr": "평지",
@@ -130,18 +115,6 @@ window.CHEONHO_WEEKLY = {
     }
   ],
   "liveIn": [
-    {
-      "region": "강동",
-      "apt": "신성",
-      "umd": "성내동",
-      "areaM2": 84.83,
-      "buildYear": 2004,
-      "priceEok": 5.2,
-      "jeonseEok": 2.5,
-      "st": "강동구청역",
-      "min": 2,
-      "strategy": "실입주"
-    },
     {
       "region": "강동",
       "apt": "천호네스빌",
@@ -161,40 +134,40 @@ window.CHEONHO_WEEKLY = {
       "regulated": false,
       "saleMedEok": 8.0,
       "gapMedEok": 3.2,
-      "gapFit": 20,
-      "count": 827
+      "gapFit": 16,
+      "count": 589
     },
     {
       "group": "강동",
       "regulated": true,
-      "saleMedEok": 13.6,
-      "gapMedEok": 8.0,
-      "gapFit": 6,
-      "count": 497
+      "saleMedEok": 14.0,
+      "gapMedEok": 8.3,
+      "gapFit": 4,
+      "count": 360
     },
     {
       "group": "송파",
       "regulated": true,
-      "saleMedEok": 19.5,
-      "gapMedEok": 12.7,
-      "gapFit": 2,
-      "count": 469
+      "saleMedEok": 20.0,
+      "gapMedEok": 12.6,
+      "gapFit": 1,
+      "count": 364
     },
     {
       "group": "성남",
       "regulated": true,
-      "saleMedEok": 10.7,
-      "gapMedEok": 5.2,
-      "gapFit": 20,
-      "count": 481
+      "saleMedEok": 10.8,
+      "gapMedEok": 5.3,
+      "gapFit": 17,
+      "count": 367
     },
     {
       "group": "분당",
       "regulated": true,
-      "saleMedEok": 15.6,
-      "gapMedEok": 9.6,
+      "saleMedEok": 15.8,
+      "gapMedEok": 9.7,
       "gapFit": 0,
-      "count": 465
+      "count": 375
     }
   ]
 };
