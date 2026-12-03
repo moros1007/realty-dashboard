@@ -1,15 +1,117 @@
 /* 자동 생성 — 직접 수정 금지. 'ⓢ 천호 역세권 업데이트.bat' 실행 시 갱신됩니다. */
 window.CHEONHO_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-03 02:52",
+  "updatedAt": "2026-12-04 06:51",
   "anchor": "천호역(5·8호선)",
   "config": {
-    "monthsBack": 4,
     "capEok": 5.0,
-    "areaMin": 45.0,
-    "areaMax": 90.0
+    "areaMax": 90.0,
+    "monthsBack": 4,
+    "areaMin": 45.0
   },
   "items": [
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "송파파인타운7단지",
+      "umd": "장지동",
+      "areaM2": 84.94,
+      "floor": 8,
+      "amountManwon": 195000,
+      "buildYear": 2007,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "jeonseManwon": 73500,
+      "jeonseSrc": "complex",
+      "gapManwon": 121500,
+      "isNew": true
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "송파시그니처롯데캐슬",
+      "umd": "거여동",
+      "areaM2": 59.98,
+      "floor": 25,
+      "amountManwon": 186000,
+      "buildYear": 2021,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "jeonseManwon": 78500,
+      "jeonseSrc": "complex",
+      "gapManwon": 107500,
+      "isNew": true
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "잠실엘스",
+      "umd": "잠실동",
+      "areaM2": 84.97,
+      "floor": 20,
+      "amountManwon": 318000,
+      "buildYear": 2008,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 135000,
+      "jeonseSrc": "complex",
+      "gapManwon": 183000,
+      "isNew": true
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "잠실엘스",
+      "umd": "잠실동",
+      "areaM2": 84.88,
+      "floor": 7,
+      "amountManwon": 312500,
+      "buildYear": 2008,
+      "dealDate": "2026-11-11",
+      "dealType": "중개거래",
+      "jeonseManwon": 135000,
+      "jeonseSrc": "complex",
+      "gapManwon": 177500,
+      "isNew": true
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "잠실엘스",
+      "umd": "잠실동",
+      "areaM2": 84.88,
+      "floor": 21,
+      "amountManwon": 320000,
+      "buildYear": 2008,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "jeonseManwon": 135000,
+      "jeonseSrc": "complex",
+      "gapManwon": 185000,
+      "isNew": true
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "거여1단지",
+      "umd": "거여동",
+      "areaM2": 49.8,
+      "floor": 9,
+      "amountManwon": 127000,
+      "buildYear": 1997,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "jeonseManwon": 43050,
+      "jeonseSrc": "complex",
+      "gapManwon": 83950,
+      "isNew": true
+    },
     {
       "group": "송파",
       "region": "송파",
@@ -25,6 +127,23 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 58800,
       "jeonseSrc": "complex",
       "gapManwon": 81200,
+      "isNew": false
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "헬리오시티",
+      "umd": "가락동",
+      "areaM2": 84.98,
+      "floor": 16,
+      "amountManwon": 287000,
+      "buildYear": 2018,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 125000,
+      "jeonseSrc": "complex",
+      "gapManwon": 162000,
       "isNew": true
     },
     {
@@ -73,10 +192,27 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-15",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 135250,
+      "gapManwon": 134250,
       "isNew": false
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "쌍용스윗닷홈거여역1차",
+      "umd": "거여동",
+      "areaM2": 84.95,
+      "floor": 9,
+      "amountManwon": 140000,
+      "buildYear": 2006,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 52780,
+      "jeonseSrc": "region",
+      "gapManwon": 87220,
+      "isNew": true
     },
     {
       "group": "송파",
@@ -107,9 +243,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 193500,
+      "gapManwon": 193000,
       "isNew": false
     },
     {
@@ -158,9 +294,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "jeonseManwon": 60300,
+      "jeonseManwon": 65000,
       "jeonseSrc": "complex",
-      "gapManwon": 75700,
+      "gapManwon": 71000,
       "isNew": false
     },
     {
@@ -365,7 +501,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 94500,
       "jeonseSrc": "complex",
       "gapManwon": 163500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -379,9 +515,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-11-20",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 124000,
+      "gapManwon": 123500,
       "isNew": false
     },
     {
@@ -464,9 +600,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166500,
+      "gapManwon": 167000,
       "isNew": false
     },
     {
@@ -532,9 +668,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166500,
+      "gapManwon": 167000,
       "isNew": false
     },
     {
@@ -566,9 +702,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 180500,
+      "gapManwon": 180000,
       "isNew": false
     },
     {
@@ -821,10 +957,10 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 57750,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 124250,
-      "isNew": true
+      "gapManwon": 125300,
+      "isNew": false
     },
     {
       "group": "송파",
@@ -838,9 +974,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166500,
+      "gapManwon": 167000,
       "isNew": false
     },
     {
@@ -855,9 +991,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166500,
+      "gapManwon": 167000,
       "isNew": false
     },
     {
@@ -906,9 +1042,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "jeonseManwon": 71650,
+      "jeonseManwon": 71900,
       "jeonseSrc": "complex",
-      "gapManwon": 111350,
+      "gapManwon": 111100,
       "isNew": false
     },
     {
@@ -974,9 +1110,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 43050,
       "jeonseSrc": "complex",
-      "gapManwon": 80900,
+      "gapManwon": 81950,
       "isNew": false
     },
     {
@@ -1025,9 +1161,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 175500,
+      "gapManwon": 175000,
       "isNew": false
     },
     {
@@ -1127,10 +1263,27 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 114000,
+      "gapManwon": 113500,
       "isNew": false
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "포레나송파",
+      "umd": "거여동",
+      "areaM2": 66.83,
+      "floor": 14,
+      "amountManwon": 175000,
+      "buildYear": 2021,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 80000,
+      "jeonseSrc": "complex",
+      "gapManwon": 95000,
+      "isNew": true
     },
     {
       "group": "송파",
@@ -1178,9 +1331,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 43050,
       "jeonseSrc": "complex",
-      "gapManwon": 80900,
+      "gapManwon": 81950,
       "isNew": false
     },
     {
@@ -1195,9 +1348,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "jeonseManwon": 87000,
+      "jeonseManwon": 86550,
       "jeonseSrc": "complex",
-      "gapManwon": 160000,
+      "gapManwon": 160450,
       "isNew": false
     },
     {
@@ -1212,9 +1365,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 185500,
+      "gapManwon": 185000,
       "isNew": false
     },
     {
@@ -1280,10 +1433,10 @@ window.CHEONHO_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "jeonseManwon": 62500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 91000,
-      "isNew": true
+      "gapManwon": 90500,
+      "isNew": false
     },
     {
       "group": "송파",
@@ -1301,6 +1454,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 90000,
       "isNew": false
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "올림픽훼밀리타운",
+      "umd": "문정동",
+      "areaM2": 84.75,
+      "floor": 6,
+      "amountManwon": 264000,
+      "buildYear": 1988,
+      "dealDate": "2026-11-03",
+      "dealType": "중개거래",
+      "jeonseManwon": 83000,
+      "jeonseSrc": "complex",
+      "gapManwon": 181000,
+      "isNew": true
     },
     {
       "group": "송파",
@@ -1348,9 +1518,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 105250,
+      "gapManwon": 104250,
       "isNew": false
     },
     {
@@ -1382,9 +1552,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166500,
+      "gapManwon": 167000,
       "isNew": false
     },
     {
@@ -1450,9 +1620,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-01",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 110750,
+      "gapManwon": 109750,
       "isNew": false
     },
     {
@@ -1467,9 +1637,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 113250,
+      "gapManwon": 112250,
       "isNew": false
     },
     {
@@ -1586,9 +1756,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "jeonseManwon": 80000,
+      "jeonseManwon": 80425,
       "jeonseSrc": "complex",
-      "gapManwon": 195000,
+      "gapManwon": 194575,
       "isNew": false
     },
     {
@@ -1637,9 +1807,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 195500,
+      "gapManwon": 195000,
       "isNew": false
     },
     {
@@ -1688,9 +1858,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 126500,
+      "gapManwon": 127000,
       "isNew": false
     },
     {
@@ -1722,9 +1892,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 103750,
+      "gapManwon": 102750,
       "isNew": false
     },
     {
@@ -2028,9 +2198,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 166400,
+      "gapManwon": 166900,
       "isNew": false
     },
     {
@@ -2062,9 +2232,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 57750,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 127250,
+      "gapManwon": 128300,
       "isNew": false
     },
     {
@@ -2113,9 +2283,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-19",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 175500,
+      "gapManwon": 175000,
       "isNew": false
     },
     {
@@ -2181,9 +2351,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 43050,
       "jeonseSrc": "complex",
-      "gapManwon": 80900,
+      "gapManwon": 81950,
       "isNew": false
     },
     {
@@ -2317,9 +2487,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 71650,
+      "jeonseManwon": 71900,
       "jeonseSrc": "complex",
-      "gapManwon": 111350,
+      "gapManwon": 111100,
       "isNew": false
     },
     {
@@ -2334,9 +2504,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 48825,
+      "jeonseManwon": 47250,
       "jeonseSrc": "complex",
-      "gapManwon": 113675,
+      "gapManwon": 115250,
       "isNew": false
     },
     {
@@ -2419,9 +2589,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 43050,
       "jeonseSrc": "complex",
-      "gapManwon": 83400,
+      "gapManwon": 84450,
       "isNew": false
     },
     {
@@ -2606,9 +2776,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 54006,
+      "gapManwon": 52000,
       "isNew": false
     },
     {
@@ -2657,9 +2827,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 121500,
+      "gapManwon": 121000,
       "isNew": false
     },
     {
@@ -2691,9 +2861,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-16",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 175500,
+      "gapManwon": 175000,
       "isNew": false
     },
     {
@@ -2708,9 +2878,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 171500,
+      "gapManwon": 172000,
       "isNew": false
     },
     {
@@ -2810,9 +2980,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 123000,
+      "gapManwon": 122500,
       "isNew": false
     },
     {
@@ -2997,9 +3167,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 185500,
+      "gapManwon": 185000,
       "isNew": false
     },
     {
@@ -3014,9 +3184,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-19",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 175500,
+      "gapManwon": 175000,
       "isNew": false
     },
     {
@@ -3133,9 +3303,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 35000,
+      "jeonseManwon": 36500,
       "jeonseSrc": "complex",
-      "gapManwon": 33000,
+      "gapManwon": 31500,
       "isNew": false
     },
     {
@@ -3201,9 +3371,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 71400,
+      "jeonseManwon": 70875,
       "jeonseSrc": "complex",
-      "gapManwon": 136600,
+      "gapManwon": 137125,
       "isNew": false
     },
     {
@@ -3252,9 +3422,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 125500,
+      "gapManwon": 125000,
       "isNew": false
     },
     {
@@ -3303,9 +3473,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 176500,
+      "gapManwon": 177000,
       "isNew": false
     },
     {
@@ -3320,9 +3490,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 178500,
+      "gapManwon": 178000,
       "isNew": false
     },
     {
@@ -3405,9 +3575,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 195500,
+      "gapManwon": 195000,
       "isNew": false
     },
     {
@@ -3533,23 +3703,6 @@ window.CHEONHO_DATA = {
       "group": "송파",
       "region": "송파",
       "code": "11710",
-      "apt": "대동1",
-      "umd": "풍납동",
-      "areaM2": 59.96,
-      "floor": 7,
-      "amountManwon": 84500,
-      "buildYear": 1999,
-      "dealDate": "2026-10-15",
-      "dealType": "중개거래",
-      "jeonseManwon": 51125,
-      "jeonseSrc": "complex",
-      "gapManwon": 33375,
-      "isNew": false
-    },
-    {
-      "group": "송파",
-      "region": "송파",
-      "code": "11710",
       "apt": "송파센텀레이크",
       "umd": "송파동",
       "areaM2": 69.41,
@@ -3609,9 +3762,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 83500,
+      "jeonseManwon": 83000,
       "jeonseSrc": "complex",
-      "gapManwon": 176500,
+      "gapManwon": 177000,
       "isNew": false
     },
     {
@@ -3677,9 +3830,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 48825,
+      "jeonseManwon": 47250,
       "jeonseSrc": "complex",
-      "gapManwon": 111675,
+      "gapManwon": 113250,
       "isNew": false
     },
     {
@@ -3745,9 +3898,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "jeonseManwon": 78700,
+      "jeonseManwon": 77675,
       "jeonseSrc": "complex",
-      "gapManwon": 113300,
+      "gapManwon": 114325,
       "isNew": false
     },
     {
@@ -3847,9 +4000,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-10-13",
       "dealType": "중개거래",
-      "jeonseManwon": 62500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 96000,
+      "gapManwon": 95500,
       "isNew": false
     },
     {
@@ -3864,9 +4017,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 197000,
+      "gapManwon": 196500,
       "isNew": false
     },
     {
@@ -3932,9 +4085,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-07",
       "dealType": "직거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 86250,
+      "gapManwon": 85250,
       "isNew": false
     },
     {
@@ -4034,9 +4187,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-10",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 43050,
       "jeonseSrc": "complex",
-      "gapManwon": 84400,
+      "gapManwon": 85450,
       "isNew": false
     },
     {
@@ -4119,9 +4272,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "jeonseManwon": 71650,
+      "jeonseManwon": 71900,
       "jeonseSrc": "complex",
-      "gapManwon": 111850,
+      "gapManwon": 111600,
       "isNew": false
     },
     {
@@ -4136,9 +4289,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "jeonseManwon": 62500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 94500,
+      "gapManwon": 94000,
       "isNew": false
     },
     {
@@ -4170,9 +4323,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 202500,
+      "gapManwon": 202000,
       "isNew": false
     },
     {
@@ -4221,9 +4374,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 124000,
+      "gapManwon": 123500,
       "isNew": false
     },
     {
@@ -4408,9 +4561,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 68500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 68500,
+      "gapManwon": 74000,
       "isNew": false
     },
     {
@@ -4442,9 +4595,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "jeonseManwon": 57750,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 127250,
+      "gapManwon": 128300,
       "isNew": false
     },
     {
@@ -4476,9 +4629,26 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 122500,
+      "gapManwon": 122000,
+      "isNew": false
+    },
+    {
+      "group": "송파",
+      "region": "송파",
+      "code": "11710",
+      "apt": "송파더플래티넘",
+      "umd": "오금동",
+      "areaM2": 66.9,
+      "floor": 8,
+      "amountManwon": 158000,
+      "buildYear": 2024,
+      "dealDate": "2026-09-20",
+      "dealType": "중개거래",
+      "jeonseManwon": 76000,
+      "jeonseSrc": "complex",
+      "gapManwon": 82000,
       "isNew": false
     },
     {
@@ -4544,9 +4714,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 185500,
+      "gapManwon": 185000,
       "isNew": false
     },
     {
@@ -4952,9 +5122,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "jeonseManwon": 69500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 123000,
+      "gapManwon": 122500,
       "isNew": false
     },
     {
@@ -5054,9 +5224,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "jeonseManwon": 71000,
+      "jeonseManwon": 73500,
       "jeonseSrc": "complex",
-      "gapManwon": 137000,
+      "gapManwon": 134500,
       "isNew": false
     },
     {
@@ -5122,9 +5292,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "jeonseManwon": 62500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 92500,
+      "gapManwon": 92000,
       "isNew": false
     },
     {
@@ -5156,9 +5326,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "jeonseManwon": 68500,
+      "jeonseManwon": 63000,
       "jeonseSrc": "complex",
-      "gapManwon": 80500,
+      "gapManwon": 86000,
       "isNew": false
     },
     {
@@ -5207,9 +5377,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 210500,
+      "gapManwon": 210000,
       "isNew": false
     },
     {
@@ -5360,9 +5530,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-09-19",
       "dealType": "중개거래",
-      "jeonseManwon": 57750,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 119250,
+      "gapManwon": 120300,
       "isNew": false
     },
     {
@@ -5411,9 +5581,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-09-18",
       "dealType": "중개거래",
-      "jeonseManwon": 57750,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 128250,
+      "gapManwon": 129300,
       "isNew": false
     },
     {
@@ -5666,9 +5836,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 110750,
+      "gapManwon": 109750,
       "isNew": false
     },
     {
@@ -5700,9 +5870,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 198000,
+      "gapManwon": 197500,
       "isNew": false
     },
     {
@@ -5955,9 +6125,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "jeonseManwon": 93750,
+      "jeonseManwon": 94750,
       "jeonseSrc": "complex",
-      "gapManwon": 119250,
+      "gapManwon": 118250,
       "isNew": false
     },
     {
@@ -6125,9 +6295,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 194500,
+      "gapManwon": 194000,
       "isNew": false
     },
     {
@@ -6227,9 +6397,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-09-02",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 62006,
+      "gapManwon": 60000,
       "isNew": false
     },
     {
@@ -6261,10 +6431,95 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-10",
       "dealType": "중개거래",
-      "jeonseManwon": 134500,
+      "jeonseManwon": 135000,
       "jeonseSrc": "complex",
-      "gapManwon": 225500,
+      "gapManwon": 225000,
       "isNew": false
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "명일지에스아파트",
+      "umd": "명일동",
+      "areaM2": 84.9,
+      "floor": 5,
+      "amountManwon": 144000,
+      "buildYear": 1999,
+      "dealDate": "2026-11-11",
+      "dealType": "중개거래",
+      "jeonseManwon": 55600,
+      "jeonseSrc": "complex",
+      "gapManwon": 88400,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "고덕그라시움",
+      "umd": "고덕동",
+      "areaM2": 84.24,
+      "floor": 29,
+      "amountManwon": 250000,
+      "buildYear": 2019,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "jeonseManwon": 97250,
+      "jeonseSrc": "complex",
+      "gapManwon": 152750,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "더샵강동센트럴시티",
+      "umd": "천호동",
+      "areaM2": 84.95,
+      "floor": 4,
+      "amountManwon": 187150,
+      "buildYear": 2025,
+      "dealDate": "2026-11-25",
+      "dealType": "직거래",
+      "jeonseManwon": 88148,
+      "jeonseSrc": "region",
+      "gapManwon": 99002,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "삼익그린2차",
+      "umd": "명일동",
+      "areaM2": 66.87,
+      "floor": 2,
+      "amountManwon": 160000,
+      "buildYear": 1983,
+      "dealDate": "2026-11-11",
+      "dealType": "직거래",
+      "jeonseManwon": 46200,
+      "jeonseSrc": "complex",
+      "gapManwon": 113800,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "길동우성",
+      "umd": "길동",
+      "areaM2": 84.75,
+      "floor": 11,
+      "amountManwon": 137000,
+      "buildYear": 1994,
+      "dealDate": "2026-11-28",
+      "dealType": "중개거래",
+      "jeonseManwon": 75000,
+      "jeonseSrc": "complex",
+      "gapManwon": 62000,
+      "isNew": true
     },
     {
       "group": "강동",
@@ -6281,7 +6536,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 91350,
       "jeonseSrc": "complex",
       "gapManwon": 146650,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6304,6 +6559,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "프라이어팰리스",
+      "umd": "암사동",
+      "areaM2": 84.99,
+      "floor": 6,
+      "amountManwon": 176500,
+      "buildYear": 2007,
+      "dealDate": "2026-11-26",
+      "dealType": "중개거래",
+      "jeonseManwon": 72450,
+      "jeonseSrc": "complex",
+      "gapManwon": 104050,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "신성둔촌미소지움2",
       "umd": "둔촌동",
       "areaM2": 59.88,
@@ -6315,7 +6587,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 56000,
       "jeonseSrc": "complex",
       "gapManwon": 84000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6349,7 +6621,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 47500,
       "jeonseSrc": "complex",
       "gapManwon": 52000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6417,7 +6689,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 41448,
       "jeonseSrc": "region",
       "gapManwon": 46552,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6474,6 +6746,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "강동파크래디앙",
+      "umd": "길동",
+      "areaM2": 54.1,
+      "floor": 8,
+      "amountManwon": 74000,
+      "buildYear": 2022,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 34854,
+      "jeonseSrc": "region",
+      "gapManwon": 39146,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "한솔애리즈",
       "umd": "성내동",
       "areaM2": 84.74,
@@ -6502,7 +6791,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 88000,
       "jeonseSrc": "complex",
       "gapManwon": 93000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6559,6 +6848,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "강동리버스트4단지",
+      "umd": "강일동",
+      "areaM2": 49.82,
+      "floor": 3,
+      "amountManwon": 101000,
+      "buildYear": 2020,
+      "dealDate": "2026-11-21",
+      "dealType": "중개거래",
+      "jeonseManwon": 47125,
+      "jeonseSrc": "complex",
+      "gapManwon": 53875,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "천호동삼성아파트",
       "umd": "천호동",
       "areaM2": 59.86,
@@ -6587,6 +6893,23 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 44000,
       "jeonseSrc": "complex",
       "gapManwon": 33500,
+      "isNew": false
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "암사동한솔",
+      "umd": "암사동",
+      "areaM2": 84.73,
+      "floor": 7,
+      "amountManwon": 143500,
+      "buildYear": 2002,
+      "dealDate": "2026-11-20",
+      "dealType": "중개거래",
+      "jeonseManwon": 52000,
+      "jeonseSrc": "complex",
+      "gapManwon": 91500,
       "isNew": true
     },
     {
@@ -6601,9 +6924,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 92000,
+      "jeonseManwon": 94000,
       "jeonseSrc": "complex",
-      "gapManwon": 140000,
+      "gapManwon": 138000,
       "isNew": false
     },
     {
@@ -6706,7 +7029,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 78700,
       "jeonseSrc": "complex",
       "gapManwon": 128100,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6848,6 +7171,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "강동리엔파크14단지",
+      "umd": "상일동",
+      "areaM2": 59.94,
+      "floor": 4,
+      "amountManwon": 110000,
+      "buildYear": 2021,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "jeonseManwon": 55500,
+      "jeonseSrc": "complex",
+      "gapManwon": 54500,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "한솔솔파크",
       "umd": "암사동",
       "areaM2": 84.98,
@@ -6877,6 +7217,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 90184,
       "isNew": false
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "아남1",
+      "umd": "고덕동",
+      "areaM2": 84.91,
+      "floor": 3,
+      "amountManwon": 149000,
+      "buildYear": 1996,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "jeonseManwon": 52000,
+      "jeonseSrc": "complex",
+      "gapManwon": 97000,
+      "isNew": true
     },
     {
       "group": "강동",
@@ -6950,6 +7307,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "강동리엔파크14단지",
+      "umd": "상일동",
+      "areaM2": 49.69,
+      "floor": 9,
+      "amountManwon": 97000,
+      "buildYear": 2021,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 47500,
+      "jeonseSrc": "complex",
+      "gapManwon": 49500,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "래미안힐스테이트고덕",
       "umd": "고덕동",
       "areaM2": 59.35,
@@ -6958,9 +7332,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "jeonseManwon": 68000,
+      "jeonseManwon": 68650,
       "jeonseSrc": "complex",
-      "gapManwon": 121000,
+      "gapManwon": 120350,
       "isNew": false
     },
     {
@@ -7013,6 +7387,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "region",
       "gapManwon": 50784,
       "isNew": false
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "고덕자이",
+      "umd": "상일동",
+      "areaM2": 59.94,
+      "floor": 5,
+      "amountManwon": 180000,
+      "buildYear": 2021,
+      "dealDate": "2026-11-12",
+      "dealType": "중개거래",
+      "jeonseManwon": 74000,
+      "jeonseSrc": "complex",
+      "gapManwon": 106000,
+      "isNew": true
     },
     {
       "group": "강동",
@@ -7094,10 +7485,27 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 46550,
       "jeonseSrc": "complex",
-      "gapManwon": 75400,
+      "gapManwon": 72950,
       "isNew": false
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
+      "apt": "성안마을청구",
+      "umd": "성내동",
+      "areaM2": 59.93,
+      "floor": 13,
+      "amountManwon": 124000,
+      "buildYear": 2002,
+      "dealDate": "2026-11-11",
+      "dealType": "중개거래",
+      "jeonseManwon": 54675,
+      "jeonseSrc": "complex",
+      "gapManwon": 69325,
+      "isNew": true
     },
     {
       "group": "강동",
@@ -7315,10 +7723,10 @@ window.CHEONHO_DATA = {
       "buildYear": 1983,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 60850,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 134150,
-      "isNew": true
+      "gapManwon": 138300,
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7349,9 +7757,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 46550,
       "jeonseSrc": "complex",
-      "gapManwon": 78900,
+      "gapManwon": 76450,
       "isNew": false
     },
     {
@@ -7400,9 +7808,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "jeonseManwon": 46000,
+      "jeonseManwon": 46100,
       "jeonseSrc": "complex",
-      "gapManwon": 83500,
+      "gapManwon": 83400,
       "isNew": false
     },
     {
@@ -7420,7 +7828,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 34600,
       "jeonseSrc": "complex",
       "gapManwon": 87400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7468,9 +7876,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 125500,
+      "gapManwon": 125000,
       "isNew": false
     },
     {
@@ -7587,9 +7995,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "jeonseManwon": 92000,
+      "jeonseManwon": 94000,
       "jeonseSrc": "complex",
-      "gapManwon": 142000,
+      "gapManwon": 140000,
       "isNew": false
     },
     {
@@ -7638,9 +8046,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 115500,
+      "gapManwon": 115000,
       "isNew": false
     },
     {
@@ -7689,9 +8097,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-11-01",
       "dealType": "중개거래",
-      "jeonseManwon": 67100,
+      "jeonseManwon": 67000,
       "jeonseSrc": "complex",
-      "gapManwon": 92400,
+      "gapManwon": 92500,
       "isNew": false
     },
     {
@@ -7800,6 +8208,23 @@ window.CHEONHO_DATA = {
       "group": "강동",
       "region": "강동",
       "code": "11740",
+      "apt": "용명브릿지아파트",
+      "umd": "천호동",
+      "areaM2": 82.18,
+      "floor": 6,
+      "amountManwon": 73500,
+      "buildYear": 2005,
+      "dealDate": "2026-10-29",
+      "dealType": "중개거래",
+      "jeonseManwon": 34618,
+      "jeonseSrc": "region",
+      "gapManwon": 38882,
+      "isNew": true
+    },
+    {
+      "group": "강동",
+      "region": "강동",
+      "code": "11740",
       "apt": "힐스테이트 강동 리버뷰",
       "umd": "암사동",
       "areaM2": 85.0,
@@ -7859,9 +8284,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 137500,
+      "gapManwon": 137000,
       "isNew": false
     },
     {
@@ -8029,9 +8454,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1983,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 60850,
+      "jeonseManwon": 56700,
       "jeonseSrc": "complex",
-      "gapManwon": 142650,
+      "gapManwon": 146800,
       "isNew": false
     },
     {
@@ -8080,9 +8505,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 120500,
+      "gapManwon": 120000,
       "isNew": false
     },
     {
@@ -8284,9 +8709,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 47400,
+      "jeonseManwon": 48800,
       "jeonseSrc": "complex",
-      "gapManwon": 66600,
+      "gapManwon": 65200,
       "isNew": false
     },
     {
@@ -8335,9 +8760,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 46000,
+      "jeonseManwon": 46100,
       "jeonseSrc": "complex",
-      "gapManwon": 76000,
+      "gapManwon": 75900,
       "isNew": false
     },
     {
@@ -8539,9 +8964,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "jeonseManwon": 72500,
+      "jeonseManwon": 70000,
       "jeonseSrc": "complex",
-      "gapManwon": 99300,
+      "gapManwon": 101800,
       "isNew": false
     },
     {
@@ -8692,9 +9117,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 46550,
       "jeonseSrc": "complex",
-      "gapManwon": 73400,
+      "gapManwon": 70950,
       "isNew": false
     },
     {
@@ -8709,9 +9134,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 44100,
+      "jeonseManwon": 46550,
       "jeonseSrc": "complex",
-      "gapManwon": 72900,
+      "gapManwon": 70450,
       "isNew": false
     },
     {
@@ -8862,9 +9287,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "jeonseManwon": 49500,
+      "jeonseManwon": 50000,
       "jeonseSrc": "complex",
-      "gapManwon": 88500,
+      "gapManwon": 88000,
       "isNew": false
     },
     {
@@ -8896,9 +9321,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 60900,
+      "jeonseManwon": 52450,
       "jeonseSrc": "complex",
-      "gapManwon": 66100,
+      "gapManwon": 74550,
       "isNew": false
     },
     {
@@ -8913,9 +9338,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1983,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 38850,
+      "jeonseManwon": 40425,
       "jeonseSrc": "complex",
-      "gapManwon": 121150,
+      "gapManwon": 119575,
       "isNew": false
     },
     {
@@ -9032,9 +9457,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 68000,
+      "jeonseManwon": 74000,
       "jeonseSrc": "complex",
-      "gapManwon": 107000,
+      "gapManwon": 101000,
       "isNew": false
     },
     {
@@ -9066,9 +9491,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 46000,
+      "jeonseManwon": 46100,
       "jeonseSrc": "complex",
-      "gapManwon": 82000,
+      "gapManwon": 81900,
       "isNew": false
     },
     {
@@ -9100,9 +9525,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 67100,
+      "jeonseManwon": 67000,
       "jeonseSrc": "complex",
-      "gapManwon": 95900,
+      "gapManwon": 96000,
       "isNew": false
     },
     {
@@ -9627,9 +10052,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 55100,
+      "jeonseManwon": 55600,
       "jeonseSrc": "complex",
-      "gapManwon": 87400,
+      "gapManwon": 86900,
       "isNew": false
     },
     {
@@ -9661,9 +10086,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-12",
       "dealType": "중개거래",
-      "jeonseManwon": 60900,
+      "jeonseManwon": 52450,
       "jeonseSrc": "complex",
-      "gapManwon": 66100,
+      "gapManwon": 74550,
       "isNew": false
     },
     {
@@ -9678,9 +10103,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 55100,
+      "jeonseManwon": 55600,
       "jeonseSrc": "complex",
-      "gapManwon": 96100,
+      "gapManwon": 95600,
       "isNew": false
     },
     {
@@ -9695,9 +10120,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-13",
       "dealType": "중개거래",
-      "jeonseManwon": 60900,
+      "jeonseManwon": 52450,
       "jeonseSrc": "complex",
-      "gapManwon": 64100,
+      "gapManwon": 72550,
       "isNew": false
     },
     {
@@ -9814,9 +10239,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-07",
       "dealType": "중개거래",
-      "jeonseManwon": 68000,
+      "jeonseManwon": 68650,
       "jeonseSrc": "complex",
-      "gapManwon": 123000,
+      "gapManwon": 122350,
       "isNew": false
     },
     {
@@ -10120,9 +10545,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-07",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 120500,
+      "gapManwon": 120000,
       "isNew": false
     },
     {
@@ -10188,9 +10613,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "jeonseManwon": 94500,
+      "jeonseManwon": 95000,
       "jeonseSrc": "complex",
-      "gapManwon": 127000,
+      "gapManwon": 126500,
       "isNew": false
     },
     {
@@ -10358,9 +10783,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1983,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 38850,
+      "jeonseManwon": 40425,
       "jeonseSrc": "complex",
-      "gapManwon": 130650,
+      "gapManwon": 129075,
       "isNew": false
     },
     {
@@ -10579,9 +11004,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 55100,
+      "jeonseManwon": 55600,
       "jeonseSrc": "complex",
-      "gapManwon": 102900,
+      "gapManwon": 102400,
       "isNew": false
     },
     {
@@ -10732,9 +11157,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "jeonseManwon": 57000,
+      "jeonseManwon": 58500,
       "jeonseSrc": "complex",
-      "gapManwon": 105000,
+      "gapManwon": 103500,
       "isNew": false
     },
     {
@@ -10868,9 +11293,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "jeonseManwon": 75850,
+      "jeonseManwon": 78200,
       "jeonseSrc": "complex",
-      "gapManwon": 122150,
+      "gapManwon": 119800,
       "isNew": false
     },
     {
@@ -11565,9 +11990,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-09-19",
       "dealType": "중개거래",
-      "jeonseManwon": 67100,
+      "jeonseManwon": 67000,
       "jeonseSrc": "complex",
-      "gapManwon": 94900,
+      "gapManwon": 95000,
       "isNew": false
     },
     {
@@ -12075,9 +12500,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-10",
       "dealType": "중개거래",
-      "jeonseManwon": 68000,
+      "jeonseManwon": 68650,
       "jeonseSrc": "complex",
-      "gapManwon": 112000,
+      "gapManwon": 111350,
       "isNew": false
     },
     {
@@ -12381,9 +12806,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 49500,
+      "jeonseManwon": 50000,
       "jeonseSrc": "complex",
-      "gapManwon": 73500,
+      "gapManwon": 73000,
       "isNew": false
     },
     {
@@ -12415,9 +12840,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1985,
       "dealDate": "2026-09-03",
       "dealType": "직거래",
-      "jeonseManwon": 52700,
+      "jeonseManwon": 50400,
       "jeonseSrc": "complex",
-      "gapManwon": 31107,
+      "gapManwon": 33407,
       "isNew": false
     },
     {
@@ -12543,6 +12968,23 @@ window.CHEONHO_DATA = {
       "group": "성남",
       "region": "성남수정",
       "code": "41131",
+      "apt": "판교밸리포레자이",
+      "umd": "고등동",
+      "areaM2": 59.92,
+      "floor": 6,
+      "amountManwon": 117500,
+      "buildYear": 2021,
+      "dealDate": "2026-11-26",
+      "dealType": "중개거래",
+      "jeonseManwon": 66750,
+      "jeonseSrc": "complex",
+      "gapManwon": 50750,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남수정",
+      "code": "41131",
       "apt": "삼정그린뷰",
       "umd": "수진동",
       "areaM2": 84.93,
@@ -12551,10 +12993,10 @@ window.CHEONHO_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "jeonseManwon": 36530,
+      "jeonseManwon": 37338,
       "jeonseSrc": "region",
-      "gapManwon": 36970,
-      "isNew": true
+      "gapManwon": 36162,
+      "isNew": false
     },
     {
       "group": "성남",
@@ -12602,9 +13044,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "jeonseManwon": 35287,
+      "jeonseManwon": 36068,
       "jeonseSrc": "region",
-      "gapManwon": 35713,
+      "gapManwon": 34932,
       "isNew": false
     },
     {
@@ -12645,6 +13087,23 @@ window.CHEONHO_DATA = {
       "group": "성남",
       "region": "성남수정",
       "code": "41131",
+      "apt": "가천대역쌍용스윗닷홈",
+      "umd": "태평동",
+      "areaM2": 84.8,
+      "floor": 7,
+      "amountManwon": 100500,
+      "buildYear": 2005,
+      "dealDate": "2026-11-17",
+      "dealType": "중개거래",
+      "jeonseManwon": 54500,
+      "jeonseSrc": "complex",
+      "gapManwon": 46000,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남수정",
+      "code": "41131",
       "apt": "판교밸리호반써밋",
       "umd": "고등동",
       "areaM2": 84.91,
@@ -12670,9 +13129,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 34542,
+      "jeonseManwon": 35306,
       "jeonseSrc": "region",
-      "gapManwon": 34958,
+      "gapManwon": 34194,
       "isNew": false
     },
     {
@@ -12708,6 +13167,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 70000,
       "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남수정",
+      "code": "41131",
+      "apt": "가천대역두산위브",
+      "umd": "태평동",
+      "areaM2": 59.61,
+      "floor": 4,
+      "amountManwon": 85000,
+      "buildYear": 2018,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 50000,
+      "jeonseSrc": "complex",
+      "gapManwon": 35000,
+      "isNew": true
     },
     {
       "group": "성남",
@@ -12826,7 +13302,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 71500,
       "jeonseSrc": "complex",
       "gapManwon": 72500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -12851,15 +13327,32 @@ window.CHEONHO_DATA = {
       "code": "41131",
       "apt": "단대푸르지오",
       "umd": "단대동",
+      "areaM2": 59.85,
+      "floor": 17,
+      "amountManwon": 126000,
+      "buildYear": 2012,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 51450,
+      "jeonseSrc": "complex",
+      "gapManwon": 74550,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남수정",
+      "code": "41131",
+      "apt": "단대푸르지오",
+      "umd": "단대동",
       "areaM2": 84.74,
       "floor": 3,
       "amountManwon": 130000,
       "buildYear": 2012,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "jeonseManwon": 59850,
+      "jeonseManwon": 60900,
       "jeonseSrc": "complex",
-      "gapManwon": 70150,
+      "gapManwon": 69100,
       "isNew": false
     },
     {
@@ -13010,9 +13503,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1982,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "jeonseManwon": 40350,
+      "jeonseManwon": 42000,
       "jeonseSrc": "complex",
-      "gapManwon": 49650,
+      "gapManwon": 48000,
       "isNew": false
     },
     {
@@ -13163,9 +13656,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-20",
       "dealType": "중개거래",
-      "jeonseManwon": 66000,
+      "jeonseManwon": 65550,
       "jeonseSrc": "complex",
-      "gapManwon": 121000,
+      "gapManwon": 121450,
       "isNew": false
     },
     {
@@ -13180,9 +13673,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "jeonseManwon": 77085,
+      "jeonseManwon": 78791,
       "jeonseSrc": "region",
-      "gapManwon": 78015,
+      "gapManwon": 76309,
       "isNew": false
     },
     {
@@ -13367,9 +13860,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 37027,
+      "jeonseManwon": 37846,
       "jeonseSrc": "region",
-      "gapManwon": 37473,
+      "gapManwon": 36654,
       "isNew": false
     },
     {
@@ -13401,9 +13894,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 66000,
+      "jeonseManwon": 65550,
       "jeonseSrc": "complex",
-      "gapManwon": 124000,
+      "gapManwon": 124450,
       "isNew": false
     },
     {
@@ -13503,9 +13996,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 45476,
+      "jeonseManwon": 46482,
       "jeonseSrc": "region",
-      "gapManwon": 46024,
+      "gapManwon": 45018,
       "isNew": false
     },
     {
@@ -13537,9 +14030,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 28826,
+      "jeonseManwon": 29464,
       "jeonseSrc": "region",
-      "gapManwon": 29174,
+      "gapManwon": 28536,
       "isNew": false
     },
     {
@@ -13826,9 +14319,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 20874,
+      "jeonseManwon": 21336,
       "jeonseSrc": "region",
-      "gapManwon": 21126,
+      "gapManwon": 20664,
       "isNew": false
     },
     {
@@ -14107,6 +14600,23 @@ window.CHEONHO_DATA = {
       "group": "성남",
       "region": "성남수정",
       "code": "41131",
+      "apt": "밀란체3",
+      "umd": "수진동",
+      "areaM2": 78.82,
+      "floor": 8,
+      "amountManwon": 85000,
+      "buildYear": 2006,
+      "dealDate": "2026-10-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 43180,
+      "jeonseSrc": "region",
+      "gapManwon": 41820,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남수정",
+      "code": "41131",
       "apt": "산성역자이푸르지오1단지",
       "umd": "신흥동",
       "areaM2": 74.96,
@@ -14302,9 +14812,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "jeonseManwon": 32305,
+      "jeonseManwon": 33020,
       "jeonseSrc": "region",
-      "gapManwon": 32695,
+      "gapManwon": 31980,
       "isNew": false
     },
     {
@@ -14727,9 +15237,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 39760,
+      "jeonseManwon": 40640,
       "jeonseSrc": "region",
-      "gapManwon": 40240,
+      "gapManwon": 39360,
       "isNew": false
     },
     {
@@ -14744,9 +15254,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1982,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 40350,
+      "jeonseManwon": 42000,
       "jeonseSrc": "complex",
-      "gapManwon": 52650,
+      "gapManwon": 51000,
       "isNew": false
     },
     {
@@ -14795,9 +15305,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 28826,
+      "jeonseManwon": 29464,
       "jeonseSrc": "region",
-      "gapManwon": 29174,
+      "gapManwon": 28536,
       "isNew": false
     },
     {
@@ -14863,9 +15373,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-09-08",
       "dealType": "중개거래",
-      "jeonseManwon": 29820,
+      "jeonseManwon": 30480,
       "jeonseSrc": "region",
-      "gapManwon": 30180,
+      "gapManwon": 29520,
       "isNew": false
     },
     {
@@ -14914,9 +15424,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2011,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "jeonseManwon": 30814,
+      "jeonseManwon": 31496,
       "jeonseSrc": "region",
-      "gapManwon": 31186,
+      "gapManwon": 30504,
       "isNew": false
     },
     {
@@ -15050,10 +15560,27 @@ window.CHEONHO_DATA = {
       "buildYear": 1982,
       "dealDate": "2026-09-01",
       "dealType": "중개거래",
-      "jeonseManwon": 40350,
+      "jeonseManwon": 42000,
       "jeonseSrc": "complex",
-      "gapManwon": 49650,
+      "gapManwon": 48000,
       "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "신흥역하늘채랜더스원3단지",
+      "umd": "중앙동",
+      "areaM2": 59.88,
+      "floor": 13,
+      "amountManwon": 139000,
+      "buildYear": 2022,
+      "dealDate": "2026-12-03",
+      "dealType": "중개거래",
+      "jeonseManwon": 60000,
+      "jeonseSrc": "complex",
+      "gapManwon": 79000,
+      "isNew": true
     },
     {
       "group": "성남",
@@ -15070,6 +15597,40 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 48000,
       "jeonseSrc": "complex",
       "gapManwon": 27000,
+      "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "산들마을2단지",
+      "umd": "여수동",
+      "areaM2": 51.93,
+      "floor": 4,
+      "amountManwon": 102800,
+      "buildYear": 2015,
+      "dealDate": "2026-11-28",
+      "dealType": "중개거래",
+      "jeonseManwon": 48300,
+      "jeonseSrc": "complex",
+      "gapManwon": 54500,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "래미안금광",
+      "umd": "금광동",
+      "areaM2": 59.9,
+      "floor": 13,
+      "amountManwon": 86500,
+      "buildYear": 2006,
+      "dealDate": "2026-11-28",
+      "dealType": "중개거래",
+      "jeonseManwon": 35000,
+      "jeonseSrc": "complex",
+      "gapManwon": 51500,
       "isNew": true
     },
     {
@@ -15093,6 +15654,40 @@ window.CHEONHO_DATA = {
       "group": "성남",
       "region": "성남중원",
       "code": "41133",
+      "apt": "은빛마을(두산위브)",
+      "umd": "은행동",
+      "areaM2": 56.64,
+      "floor": 5,
+      "amountManwon": 80000,
+      "buildYear": 2003,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 27300,
+      "jeonseSrc": "complex",
+      "gapManwon": 52700,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "신흥역하늘채랜더스원1단지",
+      "umd": "중앙동",
+      "areaM2": 74.97,
+      "floor": 5,
+      "amountManwon": 145000,
+      "buildYear": 2022,
+      "dealDate": "2026-11-27",
+      "dealType": "중개거래",
+      "jeonseManwon": 57750,
+      "jeonseSrc": "complex",
+      "gapManwon": 87250,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
       "apt": "이안모란센트럴파크",
       "umd": "하대원동",
       "areaM2": 48.38,
@@ -15101,9 +15696,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-18",
       "dealType": "직거래",
-      "jeonseManwon": 30910,
+      "jeonseManwon": 30741,
       "jeonseSrc": "region",
-      "gapManwon": 25290,
+      "gapManwon": 25459,
       "isNew": false
     },
     {
@@ -15118,10 +15713,10 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-23",
       "dealType": "중개거래",
-      "jeonseManwon": 35090,
+      "jeonseManwon": 34899,
       "jeonseSrc": "region",
-      "gapManwon": 28710,
-      "isNew": true
+      "gapManwon": 28901,
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15138,7 +15733,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52750,
       "jeonseSrc": "complex",
       "gapManwon": 52250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15155,7 +15750,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 25000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15169,9 +15764,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-12",
       "dealType": "중개거래",
-      "jeonseManwon": 35750,
+      "jeonseManwon": 35555,
       "jeonseSrc": "region",
-      "gapManwon": 29250,
+      "gapManwon": 29445,
       "isNew": false
     },
     {
@@ -15189,6 +15784,40 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 27900,
+      "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "황송마을",
+      "umd": "금광동",
+      "areaM2": 49.98,
+      "floor": 7,
+      "amountManwon": 63000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 29000,
+      "jeonseSrc": "complex",
+      "gapManwon": 34000,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "단남",
+      "umd": "금광동",
+      "areaM2": 59.92,
+      "floor": 2,
+      "amountManwon": 58000,
+      "buildYear": 2000,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 27780,
+      "jeonseSrc": "complex",
+      "gapManwon": 30220,
       "isNew": true
     },
     {
@@ -15206,7 +15835,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 40000,
       "jeonseSrc": "complex",
       "gapManwon": 15000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15240,7 +15869,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 26800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15257,7 +15886,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 62475,
       "jeonseSrc": "complex",
       "gapManwon": 61025,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15288,9 +15917,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 63550,
+      "gapManwon": 63275,
       "isNew": false
     },
     {
@@ -15305,9 +15934,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "jeonseManwon": 62700,
+      "jeonseManwon": 62358,
       "jeonseSrc": "region",
-      "gapManwon": 51300,
+      "gapManwon": 51642,
       "isNew": false
     },
     {
@@ -15326,6 +15955,40 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 58700,
       "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "e편한세상금빛그랑메종2단지",
+      "umd": "금광동",
+      "areaM2": 59.9,
+      "floor": 17,
+      "amountManwon": 113000,
+      "buildYear": 2023,
+      "dealDate": "2026-11-20",
+      "dealType": "중개거래",
+      "jeonseManwon": 52500,
+      "jeonseSrc": "complex",
+      "gapManwon": 60500,
+      "isNew": true
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "산들마을2단지",
+      "umd": "여수동",
+      "areaM2": 51.93,
+      "floor": 1,
+      "amountManwon": 98400,
+      "buildYear": 2015,
+      "dealDate": "2026-11-20",
+      "dealType": "중개거래",
+      "jeonseManwon": 48300,
+      "jeonseSrc": "complex",
+      "gapManwon": 50100,
+      "isNew": true
     },
     {
       "group": "성남",
@@ -15356,9 +16019,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "jeonseManwon": 19250,
+      "jeonseManwon": 19145,
       "jeonseSrc": "region",
-      "gapManwon": 15750,
+      "gapManwon": 15855,
       "isNew": false
     },
     {
@@ -15424,9 +16087,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 51006,
+      "gapManwon": 49000,
       "isNew": false
     },
     {
@@ -15679,9 +16342,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 62000,
+      "jeonseManwon": 60000,
       "jeonseSrc": "complex",
-      "gapManwon": 70000,
+      "gapManwon": 72000,
       "isNew": false
     },
     {
@@ -15696,9 +16359,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 62550,
+      "gapManwon": 62275,
       "isNew": false
     },
     {
@@ -15730,9 +16393,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 52206,
+      "gapManwon": 50200,
       "isNew": false
     },
     {
@@ -15900,9 +16563,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 64050,
+      "gapManwon": 63775,
       "isNew": false
     },
     {
@@ -15971,7 +16634,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 24700,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -16006,6 +16669,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 48200,
       "isNew": false
+    },
+    {
+      "group": "성남",
+      "region": "성남중원",
+      "code": "41133",
+      "apt": "롯데캐슬",
+      "umd": "중앙동",
+      "areaM2": 59.94,
+      "floor": 14,
+      "amountManwon": 111000,
+      "buildYear": 2012,
+      "dealDate": "2026-11-06",
+      "dealType": "중개거래",
+      "jeonseManwon": 53200,
+      "jeonseSrc": "complex",
+      "gapManwon": 57800,
+      "isNew": true
     },
     {
       "group": "성남",
@@ -16155,9 +16835,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 48550,
+      "gapManwon": 48275,
       "isNew": false
     },
     {
@@ -16172,9 +16852,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-10-30",
       "dealType": "직거래",
-      "jeonseManwon": 29975,
+      "jeonseManwon": 29812,
       "jeonseSrc": "region",
-      "gapManwon": 24525,
+      "gapManwon": 24688,
       "isNew": false
     },
     {
@@ -16291,9 +16971,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "jeonseManwon": 52250,
+      "jeonseManwon": 51965,
       "jeonseSrc": "region",
-      "gapManwon": 42750,
+      "gapManwon": 43035,
       "isNew": false
     },
     {
@@ -16325,9 +17005,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "jeonseManwon": 49500,
+      "jeonseManwon": 49230,
       "jeonseSrc": "region",
-      "gapManwon": 40500,
+      "gapManwon": 40770,
       "isNew": false
     },
     {
@@ -16342,9 +17022,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 38775,
+      "jeonseManwon": 38564,
       "jeonseSrc": "region",
-      "gapManwon": 31725,
+      "gapManwon": 31936,
       "isNew": false
     },
     {
@@ -16461,9 +17141,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "jeonseManwon": 38500,
+      "jeonseManwon": 38290,
       "jeonseSrc": "region",
-      "gapManwon": 31500,
+      "gapManwon": 31710,
       "isNew": false
     },
     {
@@ -16580,26 +17260,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-10-13",
       "dealType": "직거래",
-      "jeonseManwon": 31900,
+      "jeonseManwon": 31726,
       "jeonseSrc": "region",
-      "gapManwon": 26100,
-      "isNew": false
-    },
-    {
-      "group": "성남",
-      "region": "성남중원",
-      "code": "41133",
-      "apt": "한빛스위티",
-      "umd": "성남동",
-      "areaM2": 78.54,
-      "floor": 10,
-      "amountManwon": 57000,
-      "buildYear": 2005,
-      "dealDate": "2026-10-17",
-      "dealType": "중개거래",
-      "jeonseManwon": 47500,
-      "jeonseSrc": "complex",
-      "gapManwon": 9500,
+      "gapManwon": 26274,
       "isNew": false
     },
     {
@@ -16682,9 +17345,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 50006,
+      "gapManwon": 48000,
       "isNew": false
     },
     {
@@ -16716,9 +17379,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 29975,
+      "jeonseManwon": 29812,
       "jeonseSrc": "region",
-      "gapManwon": 24525,
+      "gapManwon": 24688,
       "isNew": false
     },
     {
@@ -16750,9 +17413,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 60150,
+      "gapManwon": 59875,
       "isNew": false
     },
     {
@@ -16784,9 +17447,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "jeonseManwon": 24585,
+      "jeonseManwon": 24451,
       "jeonseSrc": "region",
-      "gapManwon": 20115,
+      "gapManwon": 20249,
       "isNew": false
     },
     {
@@ -16801,9 +17464,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "jeonseManwon": 23100,
+      "jeonseManwon": 22974,
       "jeonseSrc": "region",
-      "gapManwon": 18900,
+      "gapManwon": 19026,
       "isNew": false
     },
     {
@@ -16886,9 +17549,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "jeonseManwon": 31350,
+      "jeonseManwon": 31179,
       "jeonseSrc": "region",
-      "gapManwon": 25650,
+      "gapManwon": 25821,
       "isNew": false
     },
     {
@@ -17022,9 +17685,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 30006,
+      "gapManwon": 28000,
       "isNew": false
     },
     {
@@ -17039,9 +17702,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 61550,
+      "gapManwon": 61275,
       "isNew": false
     },
     {
@@ -17243,9 +17906,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 51006,
+      "gapManwon": 49000,
       "isNew": false
     },
     {
@@ -17311,9 +17974,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 29006,
+      "gapManwon": 27000,
       "isNew": false
     },
     {
@@ -17328,9 +17991,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "jeonseManwon": 44605,
+      "jeonseManwon": 44362,
       "jeonseSrc": "region",
-      "gapManwon": 36495,
+      "gapManwon": 36738,
       "isNew": false
     },
     {
@@ -17345,9 +18008,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1990,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 21175,
+      "jeonseManwon": 21060,
       "jeonseSrc": "region",
-      "gapManwon": 17325,
+      "gapManwon": 17440,
       "isNew": false
     },
     {
@@ -17498,9 +18161,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 47306,
+      "gapManwon": 45300,
       "isNew": false
     },
     {
@@ -17702,9 +18365,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-09-11",
       "dealType": "중개거래",
-      "jeonseManwon": 49500,
+      "jeonseManwon": 49230,
       "jeonseSrc": "region",
-      "gapManwon": 40500,
+      "gapManwon": 40770,
       "isNew": false
     },
     {
@@ -17719,9 +18382,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1984,
       "dealDate": "2026-09-20",
       "dealType": "중개거래",
-      "jeonseManwon": 26400,
+      "jeonseManwon": 26256,
       "jeonseSrc": "region",
-      "gapManwon": 21600,
+      "gapManwon": 21744,
       "isNew": false
     },
     {
@@ -17787,9 +18450,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1997,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "jeonseManwon": 21835,
+      "jeonseManwon": 21716,
       "jeonseSrc": "region",
-      "gapManwon": 17865,
+      "gapManwon": 17984,
       "isNew": false
     },
     {
@@ -17923,9 +18586,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-09-15",
       "dealType": "중개거래",
-      "jeonseManwon": 33000,
+      "jeonseManwon": 32820,
       "jeonseSrc": "region",
-      "gapManwon": 27000,
+      "gapManwon": 27180,
       "isNew": false
     },
     {
@@ -18144,9 +18807,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1987,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 49775,
+      "jeonseManwon": 49504,
       "jeonseSrc": "region",
-      "gapManwon": 40725,
+      "gapManwon": 40996,
       "isNew": false
     },
     {
@@ -18178,9 +18841,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 50006,
+      "gapManwon": 48000,
       "isNew": false
     },
     {
@@ -18212,9 +18875,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 58300,
+      "gapManwon": 58025,
       "isNew": false
     },
     {
@@ -18297,9 +18960,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-09-17",
       "dealType": "중개거래",
-      "jeonseManwon": 62000,
+      "jeonseManwon": 60000,
       "jeonseSrc": "complex",
-      "gapManwon": 69000,
+      "gapManwon": 71000,
       "isNew": false
     },
     {
@@ -18314,9 +18977,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-09-16",
       "dealType": "중개거래",
-      "jeonseManwon": 29425,
+      "jeonseManwon": 29265,
       "jeonseSrc": "region",
-      "gapManwon": 24075,
+      "gapManwon": 24235,
       "isNew": false
     },
     {
@@ -18348,9 +19011,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-09-03",
       "dealType": "중개거래",
-      "jeonseManwon": 25850,
+      "jeonseManwon": 25709,
       "jeonseSrc": "region",
-      "gapManwon": 21150,
+      "gapManwon": 21291,
       "isNew": false
     },
     {
@@ -18399,9 +19062,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-10",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 54006,
+      "gapManwon": 52000,
       "isNew": false
     },
     {
@@ -18416,9 +19079,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-09-15",
       "dealType": "중개거래",
-      "jeonseManwon": 51450,
+      "jeonseManwon": 51725,
       "jeonseSrc": "complex",
-      "gapManwon": 55550,
+      "gapManwon": 55275,
       "isNew": false
     },
     {
@@ -18535,9 +19198,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-11",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 44006,
+      "gapManwon": 42000,
       "isNew": false
     },
     {
@@ -18552,9 +19215,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 52006,
+      "gapManwon": 50000,
       "isNew": false
     },
     {
@@ -18637,9 +19300,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-08",
       "dealType": "중개거래",
-      "jeonseManwon": 45994,
+      "jeonseManwon": 48000,
       "jeonseSrc": "complex",
-      "gapManwon": 44006,
+      "gapManwon": 42000,
       "isNew": false
     },
     {
@@ -18739,9 +19402,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 62000,
+      "jeonseManwon": 60000,
       "jeonseSrc": "complex",
-      "gapManwon": 71000,
+      "gapManwon": 73000,
       "isNew": false
     },
     {
@@ -18824,9 +19487,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-09-03",
       "dealType": "직거래",
-      "jeonseManwon": 62000,
+      "jeonseManwon": 60000,
       "jeonseSrc": "complex",
-      "gapManwon": 28000,
+      "gapManwon": 30000,
       "isNew": false
     },
     {
@@ -18875,9 +19538,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-09-03",
       "dealType": "중개거래",
-      "jeonseManwon": 63500,
+      "jeonseManwon": 63750,
       "jeonseSrc": "complex",
-      "gapManwon": 59500,
+      "gapManwon": 59250,
       "isNew": false
     },
     {
@@ -18969,6 +19632,57 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "구리",
       "code": "41310",
+      "apt": "인창칸타빌더헤리티지",
+      "umd": "인창동",
+      "areaM2": 84.97,
+      "floor": 3,
+      "amountManwon": 90000,
+      "buildYear": 2023,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "jeonseManwon": 63000,
+      "jeonseSrc": "complex",
+      "gapManwon": 27000,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "한라비발디",
+      "umd": "갈매동",
+      "areaM2": 84.58,
+      "floor": 18,
+      "amountManwon": 63000,
+      "buildYear": 2016,
+      "dealDate": "2026-12-01",
+      "dealType": "직거래",
+      "jeonseManwon": 49200,
+      "jeonseSrc": "complex",
+      "gapManwon": 13800,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "장자마을금호1-1",
+      "umd": "교문동",
+      "areaM2": 54.56,
+      "floor": 25,
+      "amountManwon": 98000,
+      "buildYear": 2001,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "jeonseManwon": 45675,
+      "jeonseSrc": "complex",
+      "gapManwon": 52325,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
       "apt": "주공6",
       "umd": "인창동",
       "areaM2": 58.14,
@@ -18980,6 +19694,40 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 40000,
       "jeonseSrc": "complex",
       "gapManwon": 41000,
+      "isNew": false
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "주공2",
+      "umd": "인창동",
+      "areaM2": 84.99,
+      "floor": 18,
+      "amountManwon": 92000,
+      "buildYear": 1997,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 44200,
+      "jeonseSrc": "complex",
+      "gapManwon": 47800,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "한진",
+      "umd": "인창동",
+      "areaM2": 59.94,
+      "floor": 13,
+      "amountManwon": 56000,
+      "buildYear": 2002,
+      "dealDate": "2026-11-27",
+      "dealType": "중개거래",
+      "jeonseManwon": 30968,
+      "jeonseSrc": "region",
+      "gapManwon": 25032,
       "isNew": true
     },
     {
@@ -18994,9 +19742,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-11-26",
       "dealType": "중개거래",
-      "jeonseManwon": 60000,
+      "jeonseManwon": 57500,
       "jeonseSrc": "complex",
-      "gapManwon": 20800,
+      "gapManwon": 23300,
       "isNew": false
     },
     {
@@ -19015,6 +19763,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 38550,
       "isNew": false
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "아름마을삼성",
+      "umd": "인창동",
+      "areaM2": 84.95,
+      "floor": 15,
+      "amountManwon": 70000,
+      "buildYear": 2000,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 48000,
+      "jeonseSrc": "complex",
+      "gapManwon": 22000,
+      "isNew": true
     },
     {
       "group": "별내선",
@@ -19045,9 +19810,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
-      "jeonseManwon": 31500,
+      "jeonseManwon": 50000,
       "jeonseSrc": "complex",
-      "gapManwon": 41000,
+      "gapManwon": 22500,
       "isNew": false
     },
     {
@@ -19079,9 +19844,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1990,
       "dealDate": "2026-11-24",
       "dealType": "직거래",
-      "jeonseManwon": 36350,
+      "jeonseManwon": 36700,
       "jeonseSrc": "complex",
-      "gapManwon": 58650,
+      "gapManwon": 58300,
       "isNew": false
     },
     {
@@ -19105,6 +19870,23 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "구리",
       "code": "41310",
+      "apt": "주공1",
+      "umd": "인창동",
+      "areaM2": 58.14,
+      "floor": 5,
+      "amountManwon": 77500,
+      "buildYear": 1996,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 35700,
+      "jeonseSrc": "complex",
+      "gapManwon": 41800,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
       "apt": "인창칸타빌더헤리티지",
       "umd": "인창동",
       "areaM2": 59.93,
@@ -19117,6 +19899,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 27000,
       "isNew": false
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "엘에이치이스트힐",
+      "umd": "갈매동",
+      "areaM2": 59.98,
+      "floor": 6,
+      "amountManwon": 70000,
+      "buildYear": 2016,
+      "dealDate": "2026-11-22",
+      "dealType": "중개거래",
+      "jeonseManwon": 40950,
+      "jeonseSrc": "complex",
+      "gapManwon": 29050,
+      "isNew": true
     },
     {
       "group": "별내선",
@@ -19141,15 +19940,32 @@ window.CHEONHO_DATA = {
       "code": "41310",
       "apt": "엘에이치이스트힐",
       "umd": "갈매동",
+      "areaM2": 51.79,
+      "floor": 5,
+      "amountManwon": 63500,
+      "buildYear": 2016,
+      "dealDate": "2026-11-21",
+      "dealType": "중개거래",
+      "jeonseManwon": 45000,
+      "jeonseSrc": "complex",
+      "gapManwon": 18500,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "엘에이치이스트힐",
+      "umd": "갈매동",
       "areaM2": 51.95,
       "floor": 12,
       "amountManwon": 65000,
       "buildYear": 2016,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 26750,
+      "gapManwon": 20000,
       "isNew": false
     },
     {
@@ -19368,9 +20184,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 26750,
+      "gapManwon": 20000,
       "isNew": false
     },
     {
@@ -19440,6 +20256,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 39050,
       "isNew": false
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
+      "apt": "장자마을금호1-2",
+      "umd": "교문동",
+      "areaM2": 54.95,
+      "floor": 4,
+      "amountManwon": 96000,
+      "buildYear": 2001,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 50000,
+      "jeonseSrc": "complex",
+      "gapManwon": 46000,
+      "isNew": true
     },
     {
       "group": "별내선",
@@ -19640,9 +20473,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "jeonseManwon": 31500,
+      "jeonseManwon": 50000,
       "jeonseSrc": "complex",
-      "gapManwon": 33500,
+      "gapManwon": 15000,
       "isNew": false
     },
     {
@@ -19734,6 +20567,23 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "구리",
       "code": "41310",
+      "apt": "인창2차e-편한세상",
+      "umd": "인창동",
+      "areaM2": 84.37,
+      "floor": 16,
+      "amountManwon": 95000,
+      "buildYear": 2006,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 53000,
+      "jeonseSrc": "complex",
+      "gapManwon": 42000,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "구리",
+      "code": "41310",
       "apt": "갈매역아이파크",
       "umd": "갈매동",
       "areaM2": 84.94,
@@ -19759,9 +20609,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "jeonseManwon": 31500,
+      "jeonseManwon": 50000,
       "jeonseSrc": "complex",
-      "gapManwon": 39500,
+      "gapManwon": 21000,
       "isNew": false
     },
     {
@@ -20779,9 +21629,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 60000,
+      "jeonseManwon": 57500,
       "jeonseSrc": "complex",
-      "gapManwon": 18000,
+      "gapManwon": 20500,
       "isNew": false
     },
     {
@@ -20949,9 +21799,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1990,
       "dealDate": "2026-10-21",
       "dealType": "직거래",
-      "jeonseManwon": 36350,
+      "jeonseManwon": 36700,
       "jeonseSrc": "complex",
-      "gapManwon": 25650,
+      "gapManwon": 25300,
       "isNew": false
     },
     {
@@ -21187,9 +22037,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 24450,
+      "gapManwon": 17700,
       "isNew": false
     },
     {
@@ -21289,9 +22139,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 23750,
+      "gapManwon": 17000,
       "isNew": false
     },
     {
@@ -21306,9 +22156,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 23750,
+      "gapManwon": 17000,
       "isNew": false
     },
     {
@@ -22326,9 +23176,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-19",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 24050,
+      "gapManwon": 17300,
       "isNew": false
     },
     {
@@ -22445,9 +23295,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-17",
       "dealType": "중개거래",
-      "jeonseManwon": 38250,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 23750,
+      "gapManwon": 17000,
       "isNew": false
     },
     {
@@ -22751,9 +23601,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-09-11",
       "dealType": "중개거래",
-      "jeonseManwon": 60000,
+      "jeonseManwon": 57500,
       "jeonseSrc": "complex",
-      "gapManwon": 18000,
+      "gapManwon": 20500,
       "isNew": false
     },
     {
@@ -23117,6 +23967,40 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "남양주",
       "code": "41360",
+      "apt": "다산한강반도유보라",
+      "umd": "다산동",
+      "areaM2": 84.98,
+      "floor": 1,
+      "amountManwon": 90300,
+      "buildYear": 2019,
+      "dealDate": "2026-12-02",
+      "dealType": "중개거래",
+      "jeonseManwon": 53500,
+      "jeonseSrc": "complex",
+      "gapManwon": 36800,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "남양주",
+      "code": "41360",
+      "apt": "플루리움4,5단지",
+      "umd": "다산동",
+      "areaM2": 84.73,
+      "floor": 15,
+      "amountManwon": 84000,
+      "buildYear": 2000,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "jeonseManwon": 45500,
+      "jeonseSrc": "complex",
+      "gapManwon": 38500,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "남양주",
+      "code": "41360",
       "apt": "다산롯데캐슬",
       "umd": "다산동",
       "areaM2": 84.99,
@@ -23162,7 +24046,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53500,
       "jeonseSrc": "complex",
       "gapManwon": 43000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23196,7 +24080,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53550,
       "jeonseSrc": "complex",
       "gapManwon": 53450,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23278,9 +24162,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-11-26",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 41500,
+      "gapManwon": 42500,
       "isNew": false
     },
     {
@@ -23414,9 +24298,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-20",
       "dealType": "직거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 19000,
+      "gapManwon": 16500,
       "isNew": false
     },
     {
@@ -23448,9 +24332,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "jeonseManwon": 24080,
+      "jeonseManwon": 24010,
       "jeonseSrc": "region",
-      "gapManwon": 45920,
+      "gapManwon": 45990,
       "isNew": false
     },
     {
@@ -23576,6 +24460,23 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "남양주",
       "code": "41360",
+      "apt": "한화꿈에그린",
+      "umd": "다산동",
+      "areaM2": 59.98,
+      "floor": 6,
+      "amountManwon": 72500,
+      "buildYear": 2008,
+      "dealDate": "2026-11-20",
+      "dealType": "중개거래",
+      "jeonseManwon": 27000,
+      "jeonseSrc": "complex",
+      "gapManwon": 45500,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "남양주",
+      "code": "41360",
       "apt": "별내아이파크2차",
       "umd": "별내동",
       "areaM2": 72.48,
@@ -23686,9 +24587,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 20500,
+      "gapManwon": 28000,
       "isNew": false
     },
     {
@@ -23703,9 +24604,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 40950,
+      "gapManwon": 40000,
       "isNew": false
     },
     {
@@ -23822,9 +24723,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 54000,
+      "gapManwon": 55000,
       "isNew": false
     },
     {
@@ -23916,6 +24817,23 @@ window.CHEONHO_DATA = {
       "group": "별내선",
       "region": "남양주",
       "code": "41360",
+      "apt": "다산신안인스빌퍼스트리버",
+      "umd": "다산동",
+      "areaM2": 84.96,
+      "floor": 23,
+      "amountManwon": 99800,
+      "buildYear": 2019,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "jeonseManwon": 61000,
+      "jeonseSrc": "complex",
+      "gapManwon": 38800,
+      "isNew": true
+    },
+    {
+      "group": "별내선",
+      "region": "남양주",
+      "code": "41360",
       "apt": "힐스테이트다산",
       "umd": "다산동",
       "areaM2": 84.69,
@@ -23924,9 +24842,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 57000,
+      "gapManwon": 54500,
       "isNew": false
     },
     {
@@ -23975,9 +24893,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 22463,
+      "jeonseManwon": 22398,
       "jeonseSrc": "region",
-      "gapManwon": 42837,
+      "gapManwon": 42902,
       "isNew": false
     },
     {
@@ -24060,9 +24978,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-12",
       "dealType": "중개거래",
-      "jeonseManwon": 50575,
+      "jeonseManwon": 51000,
       "jeonseSrc": "complex",
-      "gapManwon": 41925,
+      "gapManwon": 41500,
       "isNew": false
     },
     {
@@ -24417,9 +25335,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "jeonseManwon": 20640,
+      "jeonseManwon": 20580,
       "jeonseSrc": "region",
-      "gapManwon": 39360,
+      "gapManwon": 39420,
       "isNew": false
     },
     {
@@ -24451,9 +25369,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "jeonseManwon": 17716,
+      "jeonseManwon": 17664,
       "jeonseSrc": "region",
-      "gapManwon": 33784,
+      "gapManwon": 33836,
       "isNew": false
     },
     {
@@ -24468,9 +25386,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 24450,
+      "gapManwon": 24000,
       "isNew": false
     },
     {
@@ -24638,9 +25556,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-31",
       "dealType": "직거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 5000,
+      "gapManwon": 12500,
       "isNew": false
     },
     {
@@ -24723,9 +25641,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 20500,
+      "gapManwon": 28000,
       "isNew": false
     },
     {
@@ -24757,9 +25675,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 16856,
+      "jeonseManwon": 16807,
       "jeonseSrc": "region",
-      "gapManwon": 32144,
+      "gapManwon": 32193,
       "isNew": false
     },
     {
@@ -24859,9 +25777,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 16500,
+      "gapManwon": 24000,
       "isNew": false
     },
     {
@@ -24876,9 +25794,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 61000,
+      "gapManwon": 58500,
       "isNew": false
     },
     {
@@ -24927,9 +25845,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 45250,
+      "gapManwon": 46250,
       "isNew": false
     },
     {
@@ -25267,9 +26185,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "jeonseManwon": 60500,
+      "jeonseManwon": 61000,
       "jeonseSrc": "complex",
-      "gapManwon": 37500,
+      "gapManwon": 37000,
       "isNew": false
     },
     {
@@ -25335,9 +26253,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 42000,
+      "gapManwon": 43000,
       "isNew": false
     },
     {
@@ -25369,9 +26287,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 39300,
+      "gapManwon": 40300,
       "isNew": false
     },
     {
@@ -25386,9 +26304,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-25",
       "dealType": "중개거래",
-      "jeonseManwon": 25766,
+      "jeonseManwon": 25691,
       "jeonseSrc": "region",
-      "gapManwon": 49134,
+      "gapManwon": 49209,
       "isNew": false
     },
     {
@@ -25505,9 +26423,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 43350,
+      "gapManwon": 42400,
       "isNew": false
     },
     {
@@ -25692,9 +26610,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "jeonseManwon": 25800,
+      "jeonseManwon": 25725,
       "jeonseSrc": "region",
-      "gapManwon": 49200,
+      "gapManwon": 49275,
       "isNew": false
     },
     {
@@ -25743,9 +26661,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-10",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 43950,
+      "gapManwon": 43000,
       "isNew": false
     },
     {
@@ -25794,9 +26712,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-10-14",
       "dealType": "직거래",
-      "jeonseManwon": 14448,
+      "jeonseManwon": 14406,
       "jeonseSrc": "region",
-      "gapManwon": 27552,
+      "gapManwon": 27594,
       "isNew": false
     },
     {
@@ -25913,9 +26831,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-18",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 52000,
+      "gapManwon": 53000,
       "isNew": false
     },
     {
@@ -25981,9 +26899,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-10-18",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62500,
       "jeonseSrc": "complex",
-      "gapManwon": 37000,
+      "gapManwon": 37500,
       "isNew": false
     },
     {
@@ -26015,9 +26933,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 16168,
+      "jeonseManwon": 16121,
       "jeonseSrc": "region",
-      "gapManwon": 30832,
+      "gapManwon": 30879,
       "isNew": false
     },
     {
@@ -26202,9 +27120,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-10",
       "dealType": "중개거래",
-      "jeonseManwon": 25766,
+      "jeonseManwon": 25691,
       "jeonseSrc": "region",
-      "gapManwon": 49134,
+      "gapManwon": 49209,
       "isNew": false
     },
     {
@@ -26253,9 +27171,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-13",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 38950,
+      "gapManwon": 38000,
       "isNew": false
     },
     {
@@ -26491,9 +27409,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 20500,
+      "gapManwon": 28000,
       "isNew": false
     },
     {
@@ -26610,9 +27528,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 61000,
+      "gapManwon": 58500,
       "isNew": false
     },
     {
@@ -26627,9 +27545,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62500,
       "jeonseSrc": "complex",
-      "gapManwon": 42000,
+      "gapManwon": 42500,
       "isNew": false
     },
     {
@@ -26712,9 +27630,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 54800,
+      "gapManwon": 52300,
       "isNew": false
     },
     {
@@ -26831,9 +27749,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 20450,
+      "gapManwon": 20000,
       "isNew": false
     },
     {
@@ -26967,9 +27885,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 27450,
+      "gapManwon": 27000,
       "isNew": false
     },
     {
@@ -26984,9 +27902,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 20450,
+      "gapManwon": 20000,
       "isNew": false
     },
     {
@@ -27018,9 +27936,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-09-24",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 43500,
+      "gapManwon": 41000,
       "isNew": false
     },
     {
@@ -27086,9 +28004,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-24",
       "dealType": "중개거래",
-      "jeonseManwon": 50575,
+      "jeonseManwon": 51000,
       "jeonseSrc": "complex",
-      "gapManwon": 38925,
+      "gapManwon": 38500,
       "isNew": false
     },
     {
@@ -27137,9 +28055,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 24450,
+      "gapManwon": 24000,
       "isNew": false
     },
     {
@@ -27171,9 +28089,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-09-26",
       "dealType": "중개거래",
-      "jeonseManwon": 54500,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 20000,
+      "gapManwon": 27500,
       "isNew": false
     },
     {
@@ -27222,9 +28140,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 60500,
+      "jeonseManwon": 61000,
       "jeonseSrc": "complex",
-      "gapManwon": 42500,
+      "gapManwon": 42000,
       "isNew": false
     },
     {
@@ -27494,9 +28412,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-16",
       "dealType": "중개거래",
-      "jeonseManwon": 50575,
+      "jeonseManwon": 51000,
       "jeonseSrc": "complex",
-      "gapManwon": 38825,
+      "gapManwon": 38400,
       "isNew": false
     },
     {
@@ -27664,9 +28582,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-09-09",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62500,
       "jeonseSrc": "complex",
-      "gapManwon": 39000,
+      "gapManwon": 39500,
       "isNew": false
     },
     {
@@ -27681,9 +28599,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 41950,
+      "gapManwon": 41000,
       "isNew": false
     },
     {
@@ -27715,9 +28633,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62500,
       "jeonseSrc": "complex",
-      "gapManwon": 37000,
+      "gapManwon": 37500,
       "isNew": false
     },
     {
@@ -27749,9 +28667,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1988,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "jeonseManwon": 15136,
+      "jeonseManwon": 15092,
       "jeonseSrc": "region",
-      "gapManwon": 28864,
+      "gapManwon": 28908,
       "isNew": false
     },
     {
@@ -27851,9 +28769,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-09-19",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 42000,
+      "gapManwon": 43000,
       "isNew": false
     },
     {
@@ -27919,9 +28837,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-17",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 39950,
+      "gapManwon": 39000,
       "isNew": false
     },
     {
@@ -28123,9 +29041,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 44000,
+      "gapManwon": 45000,
       "isNew": false
     },
     {
@@ -28259,9 +29177,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-09-09",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 65500,
       "jeonseSrc": "complex",
-      "gapManwon": 44500,
+      "gapManwon": 42000,
       "isNew": false
     },
     {
@@ -28327,9 +29245,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-13",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 23450,
+      "gapManwon": 23000,
       "isNew": false
     },
     {
@@ -28480,9 +29398,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-06",
       "dealType": "중개거래",
-      "jeonseManwon": 46050,
+      "jeonseManwon": 47000,
       "jeonseSrc": "complex",
-      "gapManwon": 43950,
+      "gapManwon": 43000,
       "isNew": false
     },
     {
@@ -28531,9 +29449,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 63000,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 47000,
+      "gapManwon": 48000,
       "isNew": false
     },
     {
@@ -28701,9 +29619,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-02",
       "dealType": "중개거래",
-      "jeonseManwon": 60500,
+      "jeonseManwon": 61000,
       "jeonseSrc": "complex",
-      "gapManwon": 38500,
+      "gapManwon": 38000,
       "isNew": false
     },
     {
@@ -28769,9 +29687,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "jeonseManwon": 24080,
+      "jeonseManwon": 24010,
       "jeonseSrc": "region",
-      "gapManwon": 45920,
+      "gapManwon": 45990,
       "isNew": false
     },
     {
@@ -28854,9 +29772,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 44550,
+      "jeonseManwon": 45000,
       "jeonseSrc": "complex",
-      "gapManwon": 23450,
+      "gapManwon": 23000,
       "isNew": false
     },
     {
@@ -29024,10 +29942,78 @@ window.CHEONHO_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-01",
       "dealType": "중개거래",
-      "jeonseManwon": 60500,
+      "jeonseManwon": 61000,
       "jeonseSrc": "complex",
-      "gapManwon": 6500,
+      "gapManwon": 6000,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "산운마을9단지(대방노블랜드)",
+      "umd": "운중동",
+      "areaM2": 59.93,
+      "floor": 3,
+      "amountManwon": 159000,
+      "buildYear": 2008,
+      "dealDate": "2026-11-27",
+      "dealType": "중개거래",
+      "jeonseManwon": 57750,
+      "jeonseSrc": "complex",
+      "gapManwon": 101250,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "봇들마을3단지(주공)",
+      "umd": "삼평동",
+      "areaM2": 59.84,
+      "floor": 5,
+      "amountManwon": 202000,
+      "buildYear": 2009,
+      "dealDate": "2026-11-21",
+      "dealType": "중개거래",
+      "jeonseManwon": 73500,
+      "jeonseSrc": "complex",
+      "gapManwon": 128500,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "효자촌(동아)",
+      "umd": "서현동",
+      "areaM2": 84.72,
+      "floor": 10,
+      "amountManwon": 188000,
+      "buildYear": 1992,
+      "dealDate": "2026-11-30",
+      "dealType": "중개거래",
+      "jeonseManwon": 80000,
+      "jeonseSrc": "complex",
+      "gapManwon": 108000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "상록마을(보성)",
+      "umd": "정자동",
+      "areaM2": 67.44,
+      "floor": 9,
+      "amountManwon": 183000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "jeonseManwon": 58800,
+      "jeonseSrc": "complex",
+      "gapManwon": 124200,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -29044,6 +30030,74 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 82000,
       "jeonseSrc": "complex",
       "gapManwon": 148500,
+      "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "무지개(5단지)(청구)",
+      "umd": "구미동",
+      "areaM2": 58.49,
+      "floor": 5,
+      "amountManwon": 120000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-30",
+      "dealType": "중개거래",
+      "jeonseManwon": 53000,
+      "jeonseSrc": "complex",
+      "gapManwon": 67000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "느티마을(4단지)(공무원)",
+      "umd": "정자동",
+      "areaM2": 58.19,
+      "floor": 3,
+      "amountManwon": 205000,
+      "buildYear": 1994,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 82615,
+      "jeonseSrc": "region",
+      "gapManwon": 122385,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "한솔마을(6단지)(주공)",
+      "umd": "정자동",
+      "areaM2": 58.71,
+      "floor": 23,
+      "amountManwon": 162000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-30",
+      "dealType": "중개거래",
+      "jeonseManwon": 46150,
+      "jeonseSrc": "complex",
+      "gapManwon": 115850,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "무지개(3단지)(신한)",
+      "umd": "구미동",
+      "areaM2": 84.77,
+      "floor": 9,
+      "amountManwon": 148000,
+      "buildYear": 1996,
+      "dealDate": "2026-11-27",
+      "dealType": "중개거래",
+      "jeonseManwon": 70000,
+      "jeonseSrc": "complex",
+      "gapManwon": 78000,
       "isNew": true
     },
     {
@@ -29135,6 +30189,23 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
+      "apt": "무지개(5단지)(청구)",
+      "umd": "구미동",
+      "areaM2": 58.49,
+      "floor": 10,
+      "amountManwon": 123000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 53000,
+      "jeonseSrc": "complex",
+      "gapManwon": 70000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
       "apt": "매화마을공무원2",
       "umd": "야탑동",
       "areaM2": 58.71,
@@ -29147,6 +30218,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 92000,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "시범한양",
+      "umd": "서현동",
+      "areaM2": 59.13,
+      "floor": 7,
+      "amountManwon": 189500,
+      "buildYear": 1991,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 52250,
+      "jeonseSrc": "complex",
+      "gapManwon": 137250,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -29186,6 +30274,23 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
+      "apt": "효자촌(화성)",
+      "umd": "서현동",
+      "areaM2": 70.69,
+      "floor": 19,
+      "amountManwon": 158500,
+      "buildYear": 1994,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "jeonseManwon": 63000,
+      "jeonseSrc": "complex",
+      "gapManwon": 95500,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
       "apt": "목련마을(영남)",
       "umd": "야탑동",
       "areaM2": 84.93,
@@ -29211,10 +30316,10 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
-      "jeonseManwon": 54600,
+      "jeonseManwon": 59800,
       "jeonseSrc": "complex",
-      "gapManwon": 106400,
-      "isNew": true
+      "gapManwon": 101200,
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29249,6 +30354,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 97350,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "시범삼성",
+      "umd": "서현동",
+      "areaM2": 84.69,
+      "floor": 1,
+      "amountManwon": 219000,
+      "buildYear": 1991,
+      "dealDate": "2026-11-21",
+      "dealType": "중개거래",
+      "jeonseManwon": 78750,
+      "jeonseSrc": "complex",
+      "gapManwon": 140250,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -29313,9 +30435,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "jeonseManwon": 84630,
-      "jeonseSrc": "region",
-      "gapManwon": 125370,
+      "jeonseManwon": 81000,
+      "jeonseSrc": "complex",
+      "gapManwon": 129000,
       "isNew": false
     },
     {
@@ -29333,7 +30455,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 70500,
       "jeonseSrc": "complex",
       "gapManwon": 150500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29373,6 +30495,40 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
+      "apt": "한솔마을(3단지)(한일)",
+      "umd": "정자동",
+      "areaM2": 84.92,
+      "floor": 6,
+      "amountManwon": 184000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-19",
+      "dealType": "중개거래",
+      "jeonseManwon": 85000,
+      "jeonseSrc": "complex",
+      "gapManwon": 99000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "매화마을공무원2",
+      "umd": "야탑동",
+      "areaM2": 58.71,
+      "floor": 4,
+      "amountManwon": 117250,
+      "buildYear": 1995,
+      "dealDate": "2026-11-19",
+      "dealType": "중개거래",
+      "jeonseManwon": 30000,
+      "jeonseSrc": "complex",
+      "gapManwon": 87250,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
       "apt": "상록마을(임광)",
       "umd": "정자동",
       "areaM2": 84.97,
@@ -29381,9 +30537,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 78988,
-      "jeonseSrc": "region",
-      "gapManwon": 117012,
+      "jeonseManwon": 81000,
+      "jeonseSrc": "complex",
+      "gapManwon": 115000,
       "isNew": false
     },
     {
@@ -29398,9 +30554,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "jeonseManwon": 79375,
+      "jeonseManwon": 78750,
       "jeonseSrc": "complex",
-      "gapManwon": 173625,
+      "gapManwon": 174250,
       "isNew": false
     },
     {
@@ -29419,6 +30575,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 106500,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "아름마을(선경)",
+      "umd": "이매동",
+      "areaM2": 83.58,
+      "floor": 2,
+      "amountManwon": 210000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-18",
+      "dealType": "중개거래",
+      "jeonseManwon": 63000,
+      "jeonseSrc": "complex",
+      "gapManwon": 147000,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -29517,9 +30690,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "jeonseManwon": 77750,
+      "jeonseManwon": 75500,
       "jeonseSrc": "complex",
-      "gapManwon": 71750,
+      "gapManwon": 74000,
       "isNew": false
     },
     {
@@ -29662,6 +30835,23 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
+      "apt": "장미마을(동부)",
+      "umd": "야탑동",
+      "areaM2": 84.99,
+      "floor": 2,
+      "amountManwon": 161000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-17",
+      "dealType": "중개거래",
+      "jeonseManwon": 66000,
+      "jeonseSrc": "complex",
+      "gapManwon": 95000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
       "apt": "무지개(1단지)(대림)",
       "umd": "구미동",
       "areaM2": 84.97,
@@ -29670,9 +30860,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "jeonseManwon": 66500,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 78500,
+      "gapManwon": 83000,
       "isNew": false
     },
     {
@@ -29781,23 +30971,6 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
-      "apt": "까치마을(2단지)(주공)",
-      "umd": "구미동",
-      "areaM2": 49.67,
-      "floor": 12,
-      "amountManwon": 146000,
-      "buildYear": 1995,
-      "dealDate": "2026-11-14",
-      "dealType": "중개거래",
-      "jeonseManwon": 40000,
-      "jeonseSrc": "complex",
-      "gapManwon": 106000,
-      "isNew": false
-    },
-    {
-      "group": "분당",
-      "region": "분당",
-      "code": "41135",
       "apt": "봇들마을3단지(주공)",
       "umd": "삼평동",
       "areaM2": 59.84,
@@ -29826,7 +30999,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 78000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29929,6 +31102,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 75000,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "판교퍼스트힐푸르지오A2",
+      "umd": "대장동",
+      "areaM2": 84.97,
+      "floor": 10,
+      "amountManwon": 139500,
+      "buildYear": 2021,
+      "dealDate": "2026-11-12",
+      "dealType": "중개거래",
+      "jeonseManwon": 70000,
+      "jeonseSrc": "complex",
+      "gapManwon": 69500,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -30047,7 +31237,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 55650,
       "jeonseSrc": "complex",
       "gapManwon": 113350,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30167,6 +31357,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 121850,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "한솔마을(3단지)(한일)",
+      "umd": "정자동",
+      "areaM2": 84.92,
+      "floor": 7,
+      "amountManwon": 198000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-09",
+      "dealType": "중개거래",
+      "jeonseManwon": 85000,
+      "jeonseSrc": "complex",
+      "gapManwon": 113000,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -30308,6 +31515,57 @@ window.CHEONHO_DATA = {
       "group": "분당",
       "region": "분당",
       "code": "41135",
+      "apt": "정든마을(2단지)(동아)",
+      "umd": "정자동",
+      "areaM2": 84.97,
+      "floor": 19,
+      "amountManwon": 175000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 63000,
+      "jeonseSrc": "complex",
+      "gapManwon": 112000,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "장미마을(동부)",
+      "umd": "야탑동",
+      "areaM2": 70.56,
+      "floor": 4,
+      "amountManwon": 154000,
+      "buildYear": 1993,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 55600,
+      "jeonseSrc": "complex",
+      "gapManwon": 98400,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "청솔마을(공무원)",
+      "umd": "금곡동",
+      "areaM2": 58.19,
+      "floor": 2,
+      "amountManwon": 140000,
+      "buildYear": 1994,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "jeonseManwon": 47995,
+      "jeonseSrc": "complex",
+      "gapManwon": 92005,
+      "isNew": true
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
       "apt": "판교풍경채어바니티(7단지)",
       "umd": "대장동",
       "areaM2": 85.0,
@@ -30422,6 +31680,23 @@ window.CHEONHO_DATA = {
       "jeonseSrc": "complex",
       "gapManwon": 85050,
       "isNew": false
+    },
+    {
+      "group": "분당",
+      "region": "분당",
+      "code": "41135",
+      "apt": "이매촌(삼성)",
+      "umd": "이매동",
+      "areaM2": 59.54,
+      "floor": 2,
+      "amountManwon": 154500,
+      "buildYear": 1994,
+      "dealDate": "2026-11-05",
+      "dealType": "중개거래",
+      "jeonseManwon": 53000,
+      "jeonseSrc": "complex",
+      "gapManwon": 101500,
+      "isNew": true
     },
     {
       "group": "분당",
@@ -30605,9 +31880,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "jeonseManwon": 73500,
+      "jeonseManwon": 73000,
       "jeonseSrc": "complex",
-      "gapManwon": 88500,
+      "gapManwon": 89000,
       "isNew": false
     },
     {
@@ -30826,9 +32101,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "jeonseManwon": 49300,
+      "jeonseManwon": 48800,
       "jeonseSrc": "complex",
-      "gapManwon": 103700,
+      "gapManwon": 104200,
       "isNew": false
     },
     {
@@ -31135,7 +32410,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 88000,
       "jeonseSrc": "complex",
       "gapManwon": 114000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31353,9 +32628,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 77750,
+      "jeonseManwon": 75500,
       "jeonseSrc": "complex",
-      "gapManwon": 61750,
+      "gapManwon": 64000,
       "isNew": false
     },
     {
@@ -31506,9 +32781,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 54600,
+      "jeonseManwon": 59800,
       "jeonseSrc": "complex",
-      "gapManwon": 106400,
+      "gapManwon": 101200,
       "isNew": false
     },
     {
@@ -31761,9 +33036,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "jeonseManwon": 34488,
+      "jeonseManwon": 30975,
       "jeonseSrc": "complex",
-      "gapManwon": 72412,
+      "gapManwon": 75925,
       "isNew": false
     },
     {
@@ -31917,23 +33192,6 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 68150,
       "jeonseSrc": "complex",
       "gapManwon": 131650,
-      "isNew": false
-    },
-    {
-      "group": "분당",
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한신",
-      "umd": "서현동",
-      "areaM2": 84.69,
-      "floor": 12,
-      "amountManwon": 240000,
-      "buildYear": 1991,
-      "dealDate": "2026-10-29",
-      "dealType": "중개거래",
-      "jeonseManwon": 76000,
-      "jeonseSrc": "complex",
-      "gapManwon": 164000,
       "isNew": false
     },
     {
@@ -32135,9 +33393,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "jeonseManwon": 65000,
+      "jeonseManwon": 64525,
       "jeonseSrc": "complex",
-      "gapManwon": 91500,
+      "gapManwon": 91975,
       "isNew": false
     },
     {
@@ -32288,9 +33546,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1996,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "jeonseManwon": 71625,
+      "jeonseManwon": 75000,
       "jeonseSrc": "complex",
-      "gapManwon": 120375,
+      "gapManwon": 117000,
       "isNew": false
     },
     {
@@ -32322,9 +33580,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "jeonseManwon": 34488,
+      "jeonseManwon": 30975,
       "jeonseSrc": "complex",
-      "gapManwon": 72212,
+      "gapManwon": 75725,
       "isNew": false
     },
     {
@@ -32339,9 +33597,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "jeonseManwon": 66500,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 78200,
+      "gapManwon": 82700,
       "isNew": false
     },
     {
@@ -32713,9 +33971,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2010,
       "dealDate": "2026-10-20",
       "dealType": "중개거래",
-      "jeonseManwon": 74300,
+      "jeonseManwon": 75600,
       "jeonseSrc": "complex",
-      "gapManwon": 93200,
+      "gapManwon": 91900,
       "isNew": false
     },
     {
@@ -32730,9 +33988,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 34488,
+      "jeonseManwon": 30975,
       "jeonseSrc": "complex",
-      "gapManwon": 74012,
+      "gapManwon": 77525,
       "isNew": false
     },
     {
@@ -32900,9 +34158,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-18",
       "dealType": "중개거래",
-      "jeonseManwon": 34488,
+      "jeonseManwon": 30975,
       "jeonseSrc": "complex",
-      "gapManwon": 69512,
+      "gapManwon": 73025,
       "isNew": false
     },
     {
@@ -33359,9 +34617,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "jeonseManwon": 79375,
+      "jeonseManwon": 78750,
       "jeonseSrc": "complex",
-      "gapManwon": 153625,
+      "gapManwon": 154250,
       "isNew": false
     },
     {
@@ -33648,9 +34906,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-07",
       "dealType": "중개거래",
-      "jeonseManwon": 49300,
+      "jeonseManwon": 48800,
       "jeonseSrc": "complex",
-      "gapManwon": 106200,
+      "gapManwon": 106700,
       "isNew": false
     },
     {
@@ -33784,9 +35042,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "jeonseManwon": 73500,
+      "jeonseManwon": 73000,
       "jeonseSrc": "complex",
-      "gapManwon": 89500,
+      "gapManwon": 90000,
       "isNew": false
     },
     {
@@ -33801,9 +35059,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "jeonseManwon": 34488,
+      "jeonseManwon": 30975,
       "jeonseSrc": "complex",
-      "gapManwon": 73012,
+      "gapManwon": 76525,
       "isNew": false
     },
     {
@@ -34413,9 +35671,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "jeonseManwon": 65000,
+      "jeonseManwon": 64525,
       "jeonseSrc": "complex",
-      "gapManwon": 88500,
+      "gapManwon": 88975,
       "isNew": false
     },
     {
@@ -34719,9 +35977,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-09-16",
       "dealType": "중개거래",
-      "jeonseManwon": 49300,
+      "jeonseManwon": 48800,
       "jeonseSrc": "complex",
-      "gapManwon": 100700,
+      "gapManwon": 101200,
       "isNew": false
     },
     {
@@ -34770,9 +36028,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "jeonseManwon": 65000,
+      "jeonseManwon": 66625,
       "jeonseSrc": "complex",
-      "gapManwon": 105000,
+      "gapManwon": 103375,
       "isNew": false
     },
     {
@@ -34804,9 +36062,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "jeonseManwon": 65000,
+      "jeonseManwon": 66625,
       "jeonseSrc": "complex",
-      "gapManwon": 120000,
+      "gapManwon": 118375,
       "isNew": false
     },
     {
@@ -34855,9 +36113,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "jeonseManwon": 65000,
+      "jeonseManwon": 64525,
       "jeonseSrc": "complex",
-      "gapManwon": 90500,
+      "gapManwon": 90975,
       "isNew": false
     },
     {
@@ -35110,9 +36368,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-09-08",
       "dealType": "중개거래",
-      "jeonseManwon": 39230,
+      "jeonseManwon": 42000,
       "jeonseSrc": "complex",
-      "gapManwon": 110270,
+      "gapManwon": 107500,
       "isNew": false
     },
     {
@@ -35280,9 +36538,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "jeonseManwon": 55000,
+      "jeonseManwon": 56500,
       "jeonseSrc": "complex",
-      "gapManwon": 86000,
+      "gapManwon": 84500,
       "isNew": false
     },
     {
@@ -35314,9 +36572,9 @@ window.CHEONHO_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "jeonseManwon": 66500,
+      "jeonseManwon": 62000,
       "jeonseSrc": "complex",
-      "gapManwon": 76000,
+      "gapManwon": 80500,
       "isNew": false
     },
     {
@@ -35382,9 +36640,9 @@ window.CHEONHO_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-02",
       "dealType": "중개거래",
-      "jeonseManwon": 77750,
+      "jeonseManwon": 75500,
       "jeonseSrc": "complex",
-      "gapManwon": 58250,
+      "gapManwon": 60500,
       "isNew": false
     },
     {
@@ -35519,24 +36777,24 @@ window.CHEONHO_DATA = {
       "saleManwon": 140000
     },
     "성남수정": {
-      "ratioPct": 49.7,
-      "jeonseManwon": 66125,
-      "saleManwon": 133000
+      "ratioPct": 50.8,
+      "jeonseManwon": 66050,
+      "saleManwon": 130000
     },
     "성남중원": {
-      "ratioPct": 55.0,
+      "ratioPct": 54.7,
       "jeonseManwon": 52500,
-      "saleManwon": 95500
+      "saleManwon": 96000
     },
     "구리": {
       "ratioPct": 55.3,
       "jeonseManwon": 43000,
-      "saleManwon": 77800
+      "saleManwon": 77700
     },
     "남양주": {
-      "ratioPct": 34.4,
+      "ratioPct": 34.3,
       "jeonseManwon": 28235,
-      "saleManwon": 82000
+      "saleManwon": 82250
     },
     "분당": {
       "ratioPct": 40.3,
@@ -35544,5 +36802,5 @@ window.CHEONHO_DATA = {
       "saleManwon": 159000
     }
   },
-  "newCount": 33
+  "newCount": 77
 };
