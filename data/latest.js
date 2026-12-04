@@ -1,10 +1,10 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-04 06:46",
+  "updatedAt": "2026-12-04 20:15",
   "config": {
-    "areaMax": 102.0,
     "priceMaxEok": 16,
+    "areaMax": 102.0,
     "areaMin": 80.0
   },
   "myHome": {
@@ -817,7 +817,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -843,7 +843,7 @@ window.REALTY_DATA = {
       "buildYear": 1996,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -934,7 +934,7 @@ window.REALTY_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -999,7 +999,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1038,7 +1038,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1181,7 +1181,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1311,7 +1311,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1402,7 +1402,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1454,7 +1454,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1545,7 +1545,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -5302,7 +5302,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5419,7 +5419,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5575,7 +5575,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5835,7 +5835,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-11-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12348,7 +12348,7 @@ window.REALTY_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "과천",
@@ -12944,5 +12944,5 @@ window.REALTY_DATA = {
     }
   },
   "watch": [],
-  "newCount": 15
+  "newCount": 0
 };
