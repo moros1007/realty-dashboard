@@ -1,12 +1,12 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-04 06:51",
+  "updatedAt": "2026-12-04 20:16",
   "anchor": "천호역(5·8호선)",
   "config": {
-    "capEok": 5.0,
-    "areaMax": 90.0,
+    "areaMin": 45.0,
     "monthsBack": 4,
-    "areaMin": 45.0
+    "capEok": 5.0,
+    "areaMax": 90.0
   },
   "items": [
     {
@@ -24,7 +24,7 @@
       "jeonseManwon": 73500,
       "jeonseSrc": "complex",
       "gapManwon": 121500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -41,7 +41,7 @@
       "jeonseManwon": 78500,
       "jeonseSrc": "complex",
       "gapManwon": 107500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -58,7 +58,7 @@
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 183000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -75,7 +75,7 @@
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 177500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -92,7 +92,7 @@
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 185000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -109,7 +109,7 @@
       "jeonseManwon": 43050,
       "jeonseSrc": "complex",
       "gapManwon": 83950,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -143,7 +143,7 @@
       "jeonseManwon": 125000,
       "jeonseSrc": "complex",
       "gapManwon": 162000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -211,7 +211,7 @@
       "jeonseManwon": 52780,
       "jeonseSrc": "region",
       "gapManwon": 87220,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -1282,7 +1282,7 @@
       "jeonseManwon": 80000,
       "jeonseSrc": "complex",
       "gapManwon": 95000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -1469,7 +1469,7 @@
       "jeonseManwon": 83000,
       "jeonseSrc": "complex",
       "gapManwon": 181000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -6450,7 +6450,7 @@
       "jeonseManwon": 55600,
       "jeonseSrc": "complex",
       "gapManwon": 88400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6467,7 +6467,7 @@
       "jeonseManwon": 97250,
       "jeonseSrc": "complex",
       "gapManwon": 152750,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6484,7 +6484,7 @@
       "jeonseManwon": 88148,
       "jeonseSrc": "region",
       "gapManwon": 99002,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6501,7 +6501,7 @@
       "jeonseManwon": 46200,
       "jeonseSrc": "complex",
       "gapManwon": 113800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6518,7 +6518,7 @@
       "jeonseManwon": 75000,
       "jeonseSrc": "complex",
       "gapManwon": 62000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6569,7 +6569,7 @@
       "jeonseManwon": 72450,
       "jeonseSrc": "complex",
       "gapManwon": 104050,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6756,7 +6756,7 @@
       "jeonseManwon": 34854,
       "jeonseSrc": "region",
       "gapManwon": 39146,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6858,7 +6858,7 @@
       "jeonseManwon": 47125,
       "jeonseSrc": "complex",
       "gapManwon": 53875,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6909,7 +6909,7 @@
       "jeonseManwon": 52000,
       "jeonseSrc": "complex",
       "gapManwon": 91500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7181,7 +7181,7 @@
       "jeonseManwon": 55500,
       "jeonseSrc": "complex",
       "gapManwon": 54500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7232,7 +7232,7 @@
       "jeonseManwon": 52000,
       "jeonseSrc": "complex",
       "gapManwon": 97000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7317,7 +7317,7 @@
       "jeonseManwon": 47500,
       "jeonseSrc": "complex",
       "gapManwon": 49500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7402,7 +7402,7 @@
       "jeonseManwon": 74000,
       "jeonseSrc": "complex",
       "gapManwon": 106000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7504,7 +7504,7 @@
       "jeonseManwon": 54675,
       "jeonseSrc": "complex",
       "gapManwon": 69325,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -8218,7 +8218,7 @@
       "jeonseManwon": 34618,
       "jeonseSrc": "region",
       "gapManwon": 38882,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -12978,7 +12978,7 @@
       "jeonseManwon": 66750,
       "jeonseSrc": "complex",
       "gapManwon": 50750,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13097,7 +13097,7 @@
       "jeonseManwon": 54500,
       "jeonseSrc": "complex",
       "gapManwon": 46000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13182,7 +13182,7 @@
       "jeonseManwon": 50000,
       "jeonseSrc": "complex",
       "gapManwon": 35000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13335,7 +13335,7 @@
       "jeonseManwon": 51450,
       "jeonseSrc": "complex",
       "gapManwon": 74550,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -14610,7 +14610,7 @@
       "jeonseManwon": 43180,
       "jeonseSrc": "region",
       "gapManwon": 41820,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15579,7 +15579,7 @@
       "jeonseManwon": 60000,
       "jeonseSrc": "complex",
       "gapManwon": 79000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15613,7 +15613,7 @@
       "jeonseManwon": 48300,
       "jeonseSrc": "complex",
       "gapManwon": 54500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15630,7 +15630,7 @@
       "jeonseManwon": 35000,
       "jeonseSrc": "complex",
       "gapManwon": 51500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15664,7 +15664,7 @@
       "jeonseManwon": 27300,
       "jeonseSrc": "complex",
       "gapManwon": 52700,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15681,7 +15681,7 @@
       "jeonseManwon": 57750,
       "jeonseSrc": "complex",
       "gapManwon": 87250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15800,7 +15800,7 @@
       "jeonseManwon": 29000,
       "jeonseSrc": "complex",
       "gapManwon": 34000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15817,7 +15817,7 @@
       "jeonseManwon": 27780,
       "jeonseSrc": "complex",
       "gapManwon": 30220,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15970,7 +15970,7 @@
       "jeonseManwon": 52500,
       "jeonseSrc": "complex",
       "gapManwon": 60500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15987,7 +15987,7 @@
       "jeonseManwon": 48300,
       "jeonseSrc": "complex",
       "gapManwon": 50100,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -16684,7 +16684,7 @@
       "jeonseManwon": 53200,
       "jeonseSrc": "complex",
       "gapManwon": 57800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -19642,7 +19642,7 @@
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 27000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19659,7 +19659,7 @@
       "jeonseManwon": 49200,
       "jeonseSrc": "complex",
       "gapManwon": 13800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19676,7 +19676,7 @@
       "jeonseManwon": 45675,
       "jeonseSrc": "complex",
       "gapManwon": 52325,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19710,7 +19710,7 @@
       "jeonseManwon": 44200,
       "jeonseSrc": "complex",
       "gapManwon": 47800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19727,7 +19727,7 @@
       "jeonseManwon": 30968,
       "jeonseSrc": "region",
       "gapManwon": 25032,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19778,7 +19778,7 @@
       "jeonseManwon": 48000,
       "jeonseSrc": "complex",
       "gapManwon": 22000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19880,7 +19880,7 @@
       "jeonseManwon": 35700,
       "jeonseSrc": "complex",
       "gapManwon": 41800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19914,7 +19914,7 @@
       "jeonseManwon": 40950,
       "jeonseSrc": "complex",
       "gapManwon": 29050,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19948,7 +19948,7 @@
       "jeonseManwon": 45000,
       "jeonseSrc": "complex",
       "gapManwon": 18500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -20271,7 +20271,7 @@
       "jeonseManwon": 50000,
       "jeonseSrc": "complex",
       "gapManwon": 46000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -20577,7 +20577,7 @@
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 42000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23977,7 +23977,7 @@
       "jeonseManwon": 53500,
       "jeonseSrc": "complex",
       "gapManwon": 36800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23994,7 +23994,7 @@
       "jeonseManwon": 45500,
       "jeonseSrc": "complex",
       "gapManwon": 38500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -24470,7 +24470,7 @@
       "jeonseManwon": 27000,
       "jeonseSrc": "complex",
       "gapManwon": 45500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -24827,7 +24827,7 @@
       "jeonseManwon": 61000,
       "jeonseSrc": "complex",
       "gapManwon": 38800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -29961,7 +29961,7 @@
       "jeonseManwon": 57750,
       "jeonseSrc": "complex",
       "gapManwon": 101250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29978,7 +29978,7 @@
       "jeonseManwon": 73500,
       "jeonseSrc": "complex",
       "gapManwon": 128500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29995,7 +29995,7 @@
       "jeonseManwon": 80000,
       "jeonseSrc": "complex",
       "gapManwon": 108000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30012,7 +30012,7 @@
       "jeonseManwon": 58800,
       "jeonseSrc": "complex",
       "gapManwon": 124200,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30046,7 +30046,7 @@
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 67000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30063,7 +30063,7 @@
       "jeonseManwon": 82615,
       "jeonseSrc": "region",
       "gapManwon": 122385,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30080,7 +30080,7 @@
       "jeonseManwon": 46150,
       "jeonseSrc": "complex",
       "gapManwon": 115850,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30097,7 +30097,7 @@
       "jeonseManwon": 70000,
       "jeonseSrc": "complex",
       "gapManwon": 78000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30199,7 +30199,7 @@
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 70000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30233,7 +30233,7 @@
       "jeonseManwon": 52250,
       "jeonseSrc": "complex",
       "gapManwon": 137250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30284,7 +30284,7 @@
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 95500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30369,7 +30369,7 @@
       "jeonseManwon": 78750,
       "jeonseSrc": "complex",
       "gapManwon": 140250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30505,7 +30505,7 @@
       "jeonseManwon": 85000,
       "jeonseSrc": "complex",
       "gapManwon": 99000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30522,7 +30522,7 @@
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 87250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30590,7 +30590,7 @@
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 147000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30845,7 +30845,7 @@
       "jeonseManwon": 66000,
       "jeonseSrc": "complex",
       "gapManwon": 95000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31117,7 +31117,7 @@
       "jeonseManwon": 70000,
       "jeonseSrc": "complex",
       "gapManwon": 69500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31372,7 +31372,7 @@
       "jeonseManwon": 85000,
       "jeonseSrc": "complex",
       "gapManwon": 113000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31525,7 +31525,7 @@
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 112000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31542,7 +31542,7 @@
       "jeonseManwon": 55600,
       "jeonseSrc": "complex",
       "gapManwon": 98400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31559,7 +31559,7 @@
       "jeonseManwon": 47995,
       "jeonseSrc": "complex",
       "gapManwon": 92005,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31695,7 +31695,7 @@
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 101500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -36801,5 +36801,5 @@
       "saleManwon": 159000
     }
   },
-  "newCount": 77
+  "newCount": 0
 }

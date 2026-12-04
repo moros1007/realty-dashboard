@@ -1,13 +1,13 @@
 /* 자동 생성 — 직접 수정 금지. 'ⓢ 천호 역세권 업데이트.bat' 실행 시 갱신됩니다. */
 window.CHEONHO_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-04 06:51",
+  "updatedAt": "2026-12-04 20:16",
   "anchor": "천호역(5·8호선)",
   "config": {
-    "capEok": 5.0,
-    "areaMax": 90.0,
+    "areaMin": 45.0,
     "monthsBack": 4,
-    "areaMin": 45.0
+    "capEok": 5.0,
+    "areaMax": 90.0
   },
   "items": [
     {
@@ -25,7 +25,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 73500,
       "jeonseSrc": "complex",
       "gapManwon": 121500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -42,7 +42,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 78500,
       "jeonseSrc": "complex",
       "gapManwon": 107500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -59,7 +59,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 183000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -76,7 +76,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 177500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -93,7 +93,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 135000,
       "jeonseSrc": "complex",
       "gapManwon": 185000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -110,7 +110,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 43050,
       "jeonseSrc": "complex",
       "gapManwon": 83950,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -144,7 +144,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 125000,
       "jeonseSrc": "complex",
       "gapManwon": 162000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -212,7 +212,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52780,
       "jeonseSrc": "region",
       "gapManwon": 87220,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -1283,7 +1283,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 80000,
       "jeonseSrc": "complex",
       "gapManwon": 95000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -1470,7 +1470,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 83000,
       "jeonseSrc": "complex",
       "gapManwon": 181000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -6451,7 +6451,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 55600,
       "jeonseSrc": "complex",
       "gapManwon": 88400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6468,7 +6468,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 97250,
       "jeonseSrc": "complex",
       "gapManwon": 152750,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6485,7 +6485,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 88148,
       "jeonseSrc": "region",
       "gapManwon": 99002,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6502,7 +6502,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 46200,
       "jeonseSrc": "complex",
       "gapManwon": 113800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6519,7 +6519,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 75000,
       "jeonseSrc": "complex",
       "gapManwon": 62000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6570,7 +6570,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 72450,
       "jeonseSrc": "complex",
       "gapManwon": 104050,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6757,7 +6757,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 34854,
       "jeonseSrc": "region",
       "gapManwon": 39146,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6859,7 +6859,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 47125,
       "jeonseSrc": "complex",
       "gapManwon": 53875,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -6910,7 +6910,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52000,
       "jeonseSrc": "complex",
       "gapManwon": 91500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7182,7 +7182,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 55500,
       "jeonseSrc": "complex",
       "gapManwon": 54500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7233,7 +7233,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52000,
       "jeonseSrc": "complex",
       "gapManwon": 97000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7318,7 +7318,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 47500,
       "jeonseSrc": "complex",
       "gapManwon": 49500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7403,7 +7403,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 74000,
       "jeonseSrc": "complex",
       "gapManwon": 106000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7505,7 +7505,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 54675,
       "jeonseSrc": "complex",
       "gapManwon": 69325,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -8219,7 +8219,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 34618,
       "jeonseSrc": "region",
       "gapManwon": 38882,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -12979,7 +12979,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 66750,
       "jeonseSrc": "complex",
       "gapManwon": 50750,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13098,7 +13098,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 54500,
       "jeonseSrc": "complex",
       "gapManwon": 46000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13183,7 +13183,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 50000,
       "jeonseSrc": "complex",
       "gapManwon": 35000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -13336,7 +13336,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 51450,
       "jeonseSrc": "complex",
       "gapManwon": 74550,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -14611,7 +14611,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 43180,
       "jeonseSrc": "region",
       "gapManwon": 41820,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15580,7 +15580,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 60000,
       "jeonseSrc": "complex",
       "gapManwon": 79000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15614,7 +15614,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 48300,
       "jeonseSrc": "complex",
       "gapManwon": 54500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15631,7 +15631,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 35000,
       "jeonseSrc": "complex",
       "gapManwon": 51500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15665,7 +15665,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 27300,
       "jeonseSrc": "complex",
       "gapManwon": 52700,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15682,7 +15682,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 57750,
       "jeonseSrc": "complex",
       "gapManwon": 87250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15801,7 +15801,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 29000,
       "jeonseSrc": "complex",
       "gapManwon": 34000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15818,7 +15818,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 27780,
       "jeonseSrc": "complex",
       "gapManwon": 30220,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15971,7 +15971,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52500,
       "jeonseSrc": "complex",
       "gapManwon": 60500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15988,7 +15988,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 48300,
       "jeonseSrc": "complex",
       "gapManwon": 50100,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -16685,7 +16685,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53200,
       "jeonseSrc": "complex",
       "gapManwon": 57800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -19643,7 +19643,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 27000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19660,7 +19660,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 49200,
       "jeonseSrc": "complex",
       "gapManwon": 13800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19677,7 +19677,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 45675,
       "jeonseSrc": "complex",
       "gapManwon": 52325,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19711,7 +19711,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 44200,
       "jeonseSrc": "complex",
       "gapManwon": 47800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19728,7 +19728,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30968,
       "jeonseSrc": "region",
       "gapManwon": 25032,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19779,7 +19779,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 48000,
       "jeonseSrc": "complex",
       "gapManwon": 22000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19881,7 +19881,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 35700,
       "jeonseSrc": "complex",
       "gapManwon": 41800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19915,7 +19915,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 40950,
       "jeonseSrc": "complex",
       "gapManwon": 29050,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -19949,7 +19949,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 45000,
       "jeonseSrc": "complex",
       "gapManwon": 18500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -20272,7 +20272,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 50000,
       "jeonseSrc": "complex",
       "gapManwon": 46000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -20578,7 +20578,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 42000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23978,7 +23978,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53500,
       "jeonseSrc": "complex",
       "gapManwon": 36800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23995,7 +23995,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 45500,
       "jeonseSrc": "complex",
       "gapManwon": 38500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -24471,7 +24471,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 27000,
       "jeonseSrc": "complex",
       "gapManwon": 45500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -24828,7 +24828,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 61000,
       "jeonseSrc": "complex",
       "gapManwon": 38800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -29962,7 +29962,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 57750,
       "jeonseSrc": "complex",
       "gapManwon": 101250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29979,7 +29979,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 73500,
       "jeonseSrc": "complex",
       "gapManwon": 128500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -29996,7 +29996,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 80000,
       "jeonseSrc": "complex",
       "gapManwon": 108000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30013,7 +30013,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 58800,
       "jeonseSrc": "complex",
       "gapManwon": 124200,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30047,7 +30047,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 67000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30064,7 +30064,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 82615,
       "jeonseSrc": "region",
       "gapManwon": 122385,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30081,7 +30081,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 46150,
       "jeonseSrc": "complex",
       "gapManwon": 115850,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30098,7 +30098,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 70000,
       "jeonseSrc": "complex",
       "gapManwon": 78000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30200,7 +30200,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 70000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30234,7 +30234,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 52250,
       "jeonseSrc": "complex",
       "gapManwon": 137250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30285,7 +30285,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 95500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30370,7 +30370,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 78750,
       "jeonseSrc": "complex",
       "gapManwon": 140250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30506,7 +30506,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 85000,
       "jeonseSrc": "complex",
       "gapManwon": 99000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30523,7 +30523,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30000,
       "jeonseSrc": "complex",
       "gapManwon": 87250,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30591,7 +30591,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 147000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -30846,7 +30846,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 66000,
       "jeonseSrc": "complex",
       "gapManwon": 95000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31118,7 +31118,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 70000,
       "jeonseSrc": "complex",
       "gapManwon": 69500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31373,7 +31373,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 85000,
       "jeonseSrc": "complex",
       "gapManwon": 113000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31526,7 +31526,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 63000,
       "jeonseSrc": "complex",
       "gapManwon": 112000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31543,7 +31543,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 55600,
       "jeonseSrc": "complex",
       "gapManwon": 98400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31560,7 +31560,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 47995,
       "jeonseSrc": "complex",
       "gapManwon": 92005,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -31696,7 +31696,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 53000,
       "jeonseSrc": "complex",
       "gapManwon": 101500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -36802,5 +36802,5 @@ window.CHEONHO_DATA = {
       "saleManwon": 159000
     }
   },
-  "newCount": 77
+  "newCount": 0
 };
