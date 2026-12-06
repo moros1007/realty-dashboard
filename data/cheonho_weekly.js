@@ -1,9 +1,9 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-12-05 12:52",
-  "weekLabel": "2026년 12월 5일",
+  "generatedAt": "2026-12-06 12:31",
+  "weekLabel": "2026년 12월 6일",
   "capEok": 5.0,
-  "dataUpdated": "2026-12-05 12:52",
+  "dataUpdated": "2026-12-06 12:31",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
   "byeollaeFit": 7,
@@ -114,20 +114,7 @@ window.CHEONHO_WEEKLY = {
       "strategy": "전세끼고"
     }
   ],
-  "liveIn": [
-    {
-      "region": "강동",
-      "apt": "천호네스빌",
-      "umd": "천호동",
-      "areaM2": 50.46,
-      "buildYear": 2003,
-      "priceEok": 4.4,
-      "jeonseEok": 2.1,
-      "st": "천호역",
-      "min": 0,
-      "strategy": "실입주"
-    }
-  ],
+  "liveIn": [],
   "groups": [
     {
       "group": "별내선",
@@ -140,18 +127,18 @@ window.CHEONHO_WEEKLY = {
     {
       "group": "강동",
       "regulated": true,
-      "saleMedEok": 14.0,
+      "saleMedEok": 14.1,
       "gapMedEok": 8.5,
-      "gapFit": 3,
-      "count": 389
+      "gapFit": 2,
+      "count": 387
     },
     {
       "group": "송파",
       "regulated": true,
       "saleMedEok": 19.9,
-      "gapMedEok": 12.6,
+      "gapMedEok": 12.5,
       "gapFit": 1,
-      "count": 384
+      "count": 385
     },
     {
       "group": "성남",
@@ -159,7 +146,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 10.6,
       "gapMedEok": 5.2,
       "gapFit": 17,
-      "count": 400
+      "count": 398
     },
     {
       "group": "분당",
