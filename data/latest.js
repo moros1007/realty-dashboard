@@ -1,7 +1,7 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-08 16:51",
+  "updatedAt": "2026-12-09 16:06",
   "config": {
     "priceMaxEok": 16,
     "areaMax": 102.0,
@@ -9,7 +9,20 @@ window.REALTY_DATA = {
   },
   "myHome": {
     "addr": "성남시 수정구 신흥동",
+    "label": "산성역자이푸르지오",
     "items": [
+      {
+        "region": "산성역자이푸르지오",
+        "code": "41131",
+        "apt": "산성역자이푸르지오1단지",
+        "umd": "신흥동",
+        "areaM2": 59.97,
+        "floor": 12,
+        "amountManwon": 137000,
+        "buildYear": 2024,
+        "dealDate": "2026-11-28",
+        "dealType": "중개거래"
+      },
       {
         "region": "산성역자이푸르지오",
         "code": "41131",
@@ -802,10 +815,35 @@ window.REALTY_DATA = {
         "dealDate": "2026-07-03",
         "dealType": "중개거래"
       }
-    ],
-    "label": "산성역자이푸르지오"
+    ]
   },
   "items": [
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "푸른마을(신성)",
+      "umd": "수내동",
+      "areaM2": 84.72,
+      "floor": 10,
+      "amountManwon": 220000,
+      "buildYear": 1992,
+      "dealDate": "2026-12-05",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "아름마을(두산)",
+      "umd": "이매동",
+      "areaM2": 84.84,
+      "floor": 2,
+      "amountManwon": 174000,
+      "buildYear": 1992,
+      "dealDate": "2026-12-05",
+      "dealType": "중개거래",
+      "isNew": true
+    },
     {
       "region": "분당",
       "code": "41135",
@@ -816,6 +854,19 @@ window.REALTY_DATA = {
       "amountManwon": 237000,
       "buildYear": 1993,
       "dealDate": "2026-12-02",
+      "dealType": "중개거래",
+      "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "까치마을(1단지)(대우롯데선경)",
+      "umd": "구미동",
+      "areaM2": 84.79,
+      "floor": 3,
+      "amountManwon": 205000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-17",
       "dealType": "중개거래",
       "isNew": true
     },
@@ -830,20 +881,33 @@ window.REALTY_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
+      "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "백현마을8단지(대림)",
+      "umd": "백현동",
+      "areaM2": 101.46,
+      "floor": 10,
+      "amountManwon": 259000,
+      "buildYear": 2009,
+      "dealDate": "2026-11-27",
+      "dealType": "중개거래",
       "isNew": true
     },
     {
       "region": "분당",
       "code": "41135",
-      "apt": "효자촌(동아)",
-      "umd": "서현동",
-      "areaM2": 84.72,
-      "floor": 10,
-      "amountManwon": 188000,
-      "buildYear": 1992,
-      "dealDate": "2026-11-30",
+      "apt": "판교원마을7단지(모아미래도)",
+      "umd": "판교동",
+      "areaM2": 80.21,
+      "floor": 5,
+      "amountManwon": 171500,
+      "buildYear": 2009,
+      "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": false
+      "isNew": true
     },
     {
       "region": "분당",
@@ -869,7 +933,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -908,7 +972,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -948,6 +1012,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "정든마을(6단지)(우성)",
+      "umd": "정자동",
+      "areaM2": 84.97,
+      "floor": 1,
+      "amountManwon": 169500,
+      "buildYear": 1994,
+      "dealDate": "2026-11-25",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "분당",
@@ -1056,6 +1133,19 @@ window.REALTY_DATA = {
     {
       "region": "분당",
       "code": "41135",
+      "apt": "백현마을2단지",
+      "umd": "백현동",
+      "areaM2": 84.5,
+      "floor": 11,
+      "amountManwon": 255000,
+      "buildYear": 2009,
+      "dealDate": "2026-11-19",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
       "apt": "한솔마을(3단지)(한일)",
       "umd": "정자동",
       "areaM2": 84.92,
@@ -1090,7 +1180,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1342,6 +1432,19 @@ window.REALTY_DATA = {
     {
       "region": "분당",
       "code": "41135",
+      "apt": "푸른마을(벽산)",
+      "umd": "수내동",
+      "areaM2": 84.72,
+      "floor": 9,
+      "amountManwon": 212000,
+      "buildYear": 1992,
+      "dealDate": "2026-11-13",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
       "apt": "봇들마을1단지(판교신미주)",
       "umd": "삼평동",
       "areaM2": 82.79,
@@ -1376,7 +1479,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1420,6 +1523,19 @@ window.REALTY_DATA = {
     {
       "region": "분당",
       "code": "41135",
+      "apt": "청솔마을(유천)",
+      "umd": "금곡동",
+      "areaM2": 84.6,
+      "floor": 5,
+      "amountManwon": 200000,
+      "buildYear": 1995,
+      "dealDate": "2026-11-11",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
       "apt": "봇들마을1단지(판교신미주)",
       "umd": "삼평동",
       "areaM2": 83.24,
@@ -1454,7 +1570,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1649,7 +1765,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1871,6 +1987,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "시범한신",
+      "umd": "서현동",
+      "areaM2": 84.69,
+      "floor": 12,
+      "amountManwon": 235000,
+      "buildYear": 1991,
+      "dealDate": "2026-10-29",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "분당",
@@ -3565,6 +3694,19 @@ window.REALTY_DATA = {
     {
       "region": "분당",
       "code": "41135",
+      "apt": "푸른마을(벽산)",
+      "umd": "수내동",
+      "areaM2": 101.82,
+      "floor": 3,
+      "amountManwon": 218000,
+      "buildYear": 1992,
+      "dealDate": "2026-08-17",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
       "apt": "이매촌(삼성)",
       "umd": "이매동",
       "areaM2": 84.94,
@@ -3951,6 +4093,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "푸른마을(벽산)",
+      "umd": "수내동",
+      "areaM2": 84.72,
+      "floor": 2,
+      "amountManwon": 191000,
+      "buildYear": 1992,
+      "dealDate": "2026-07-28",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "분당",
@@ -5367,7 +5522,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-12-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5554,6 +5709,19 @@ window.REALTY_DATA = {
     {
       "region": "평촌",
       "code": "41173",
+      "apt": "평촌자이아이파크",
+      "umd": "비산동",
+      "areaM2": 84.99,
+      "floor": 28,
+      "amountManwon": 128000,
+      "buildYear": 2021,
+      "dealDate": "2026-11-14",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
       "apt": "호계2차현대홈타운",
       "umd": "호계동",
       "areaM2": 84.91,
@@ -5693,6 +5861,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
+      "apt": "무궁화진흥",
+      "umd": "호계동",
+      "areaM2": 84.63,
+      "floor": 14,
+      "amountManwon": 100000,
+      "buildYear": 1992,
+      "dealDate": "2026-11-15",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -6135,6 +6316,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-11-08",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
+      "apt": "향촌마을현대4차",
+      "umd": "평촌동",
+      "areaM2": 84.99,
+      "floor": 15,
+      "amountManwon": 149000,
+      "buildYear": 1992,
+      "dealDate": "2026-11-07",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -9059,7 +9253,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12470,6 +12664,19 @@ window.REALTY_DATA = {
     {
       "region": "과천",
       "code": "41290",
+      "apt": "과천린파밀리에",
+      "umd": "갈현동",
+      "areaM2": 84.81,
+      "floor": 25,
+      "amountManwon": 183000,
+      "buildYear": 2024,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "과천",
+      "code": "41290",
       "apt": "과천위버필드",
       "umd": "원문동",
       "areaM2": 84.98,
@@ -12504,7 +12711,7 @@ window.REALTY_DATA = {
       "buildYear": 2020,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "과천",
@@ -13133,24 +13340,24 @@ window.REALTY_DATA = {
   ],
   "jeonse": {
     "분당": {
-      "ratioPct": 41.0,
-      "jeonseManwon": 77000,
-      "saleManwon": 188000,
-      "count": 1011
+      "ratioPct": 40.6,
+      "jeonseManwon": 76650,
+      "saleManwon": 189000,
+      "count": 1015
     },
     "평촌": {
-      "ratioPct": 58.0,
+      "ratioPct": 57.9,
       "jeonseManwon": 56000,
-      "saleManwon": 96500,
-      "count": 831
+      "saleManwon": 96750,
+      "count": 841
     },
     "과천": {
-      "ratioPct": 40.8,
+      "ratioPct": 41.0,
       "jeonseManwon": 100000,
-      "saleManwon": 245000,
-      "count": 243
+      "saleManwon": 243750,
+      "count": 244
     }
   },
   "watch": [],
-  "newCount": 11
+  "newCount": 16
 };
