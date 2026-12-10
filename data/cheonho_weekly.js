@@ -1,9 +1,9 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-12-09 16:14",
-  "weekLabel": "2026년 12월 9일",
+  "generatedAt": "2026-12-10 19:52",
+  "weekLabel": "2026년 12월 10일",
   "capEok": 5.0,
-  "dataUpdated": "2026-12-09 16:14",
+  "dataUpdated": "2026-12-10 19:52",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
   "byeollaeFit": 7,
@@ -76,8 +76,8 @@ window.CHEONHO_WEEKLY = {
       "floor": 13,
       "buildYear": 1999,
       "priceEok": 4.7,
-      "jeonseEok": 1.6,
-      "gapEok": 3.1,
+      "jeonseEok": 1.7,
+      "gapEok": 3.0,
       "st": "다산역",
       "min": 15,
       "terr": "평지",
@@ -106,8 +106,8 @@ window.CHEONHO_WEEKLY = {
       "floor": 2,
       "buildYear": 1988,
       "priceEok": 4.2,
-      "jeonseEok": 1.4,
-      "gapEok": 2.8,
+      "jeonseEok": 1.5,
+      "gapEok": 2.7,
       "st": "다산역",
       "min": 15,
       "terr": "평지",
@@ -122,7 +122,7 @@ window.CHEONHO_WEEKLY = {
       "areaM2": 50.46,
       "buildYear": 2003,
       "priceEok": 4.4,
-      "jeonseEok": 2.1,
+      "jeonseEok": 2.0,
       "st": "천호역",
       "min": 0,
       "strategy": "실입주"
@@ -135,31 +135,31 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 8.0,
       "gapMedEok": 3.2,
       "gapFit": 16,
-      "count": 634
+      "count": 638
     },
     {
       "group": "강동",
       "regulated": true,
-      "saleMedEok": 14.1,
+      "saleMedEok": 14.2,
       "gapMedEok": 8.5,
       "gapFit": 3,
-      "count": 409
+      "count": 413
     },
     {
       "group": "송파",
       "regulated": true,
-      "saleMedEok": 19.8,
-      "gapMedEok": 12.5,
+      "saleMedEok": 20.0,
+      "gapMedEok": 12.6,
       "gapFit": 1,
-      "count": 398
+      "count": 404
     },
     {
       "group": "성남",
       "regulated": true,
-      "saleMedEok": 10.5,
-      "gapMedEok": 5.1,
+      "saleMedEok": 10.6,
+      "gapMedEok": 5.2,
       "gapFit": 17,
-      "count": 418
+      "count": 425
     },
     {
       "group": "분당",
@@ -167,7 +167,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 16.1,
       "gapMedEok": 9.9,
       "gapFit": 0,
-      "count": 443
+      "count": 457
     }
   ]
 };
