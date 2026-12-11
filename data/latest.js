@@ -1,14 +1,13 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-10 19:44",
+  "updatedAt": "2026-12-11 20:46",
   "config": {
-    "priceMaxEok": 16,
     "areaMin": 80.0,
-    "areaMax": 102.0
+    "areaMax": 102.0,
+    "priceMaxEok": 16
   },
   "myHome": {
-    "label": "산성역자이푸르지오",
     "addr": "성남시 수정구 신흥동",
     "items": [
       {
@@ -815,7 +814,8 @@ window.REALTY_DATA = {
         "dealDate": "2026-07-03",
         "dealType": "중개거래"
       }
-    ]
+    ],
+    "label": "산성역자이푸르지오"
   },
   "items": [
     {
@@ -829,7 +829,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-12-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -881,7 +881,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -907,7 +907,7 @@ window.REALTY_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1245,7 +1245,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1479,7 +1479,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-11-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -5592,6 +5592,19 @@ window.REALTY_DATA = {
     {
       "region": "평촌",
       "code": "41173",
+      "apt": "삼성래미안",
+      "umd": "비산동",
+      "areaM2": 84.92,
+      "floor": 19,
+      "amountManwon": 101000,
+      "buildYear": 2003,
+      "dealDate": "2026-11-28",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
       "apt": "신도브래뉴",
       "umd": "호계동",
       "areaM2": 83.0,
@@ -5613,7 +5626,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5626,7 +5639,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5639,7 +5652,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5665,7 +5678,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5691,7 +5704,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5743,7 +5756,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5757,6 +5770,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
+      "apt": "흥화브라운빌",
+      "umd": "호계동",
+      "areaM2": 84.91,
+      "floor": 2,
+      "amountManwon": 63000,
+      "buildYear": 2005,
+      "dealDate": "2026-11-24",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -13486,21 +13512,21 @@ window.REALTY_DATA = {
       "ratioPct": 40.5,
       "jeonseManwon": 76650,
       "saleManwon": 189250,
-      "count": 1024
+      "count": 1038
     },
     "평촌": {
       "ratioPct": 57.6,
       "jeonseManwon": 56000,
       "saleManwon": 97250,
-      "count": 847
+      "count": 854
     },
     "과천": {
       "ratioPct": 41.0,
       "jeonseManwon": 100000,
       "saleManwon": 243750,
-      "count": 248
+      "count": 250
     }
   },
   "watch": [],
-  "newCount": 11
+  "newCount": 2
 };
