@@ -1,13 +1,14 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-12 20:58",
+  "updatedAt": "2026-12-13 18:46",
   "config": {
-    "areaMax": 102.0,
     "priceMaxEok": 16,
+    "areaMax": 102.0,
     "areaMin": 80.0
   },
   "myHome": {
+    "label": "산성역자이푸르지오",
     "items": [
       {
         "region": "산성역자이푸르지오",
@@ -814,8 +815,7 @@ window.REALTY_DATA = {
         "dealType": "중개거래"
       }
     ],
-    "addr": "성남시 수정구 신흥동",
-    "label": "산성역자이푸르지오"
+    "addr": "성남시 수정구 신흥동"
   },
   "items": [
     {
@@ -1011,7 +1011,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -5977,7 +5977,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6016,7 +6016,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6081,7 +6081,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -13570,7 +13570,7 @@ window.REALTY_DATA = {
       "ratioPct": 57.4,
       "jeonseManwon": 56000,
       "saleManwon": 97500,
-      "count": 860
+      "count": 861
     },
     "과천": {
       "ratioPct": 41.0,
@@ -13580,5 +13580,5 @@ window.REALTY_DATA = {
     }
   },
   "watch": [],
-  "newCount": 4
+  "newCount": 0
 };
