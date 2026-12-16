@@ -1,15 +1,13 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-16 01:31",
+  "updatedAt": "2026-12-16 19:36",
   "config": {
-    "areaMax": 102.0,
     "areaMin": 80.0,
+    "areaMax": 102.0,
     "priceMaxEok": 16
   },
   "myHome": {
-    "label": "산성역자이푸르지오",
-    "addr": "성남시 수정구 신흥동",
     "items": [
       {
         "region": "산성역자이푸르지오",
@@ -827,7 +825,9 @@ window.REALTY_DATA = {
         "dealDate": "2026-07-03",
         "dealType": "중개거래"
       }
-    ]
+    ],
+    "addr": "성남시 수정구 신흥동",
+    "label": "산성역자이푸르지오"
   },
   "items": [
     {
@@ -867,7 +867,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-12-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -881,6 +881,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-12-05",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "한솔마을(2단지)(LG)",
+      "umd": "정자동",
+      "areaM2": 101.85,
+      "floor": 2,
+      "amountManwon": 202500,
+      "buildYear": 1995,
+      "dealDate": "2026-12-05",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "분당",
@@ -1075,7 +1088,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1171,6 +1184,19 @@ window.REALTY_DATA = {
     {
       "region": "분당",
       "code": "41135",
+      "apt": "이매촌(청구)",
+      "umd": "이매동",
+      "areaM2": 84.99,
+      "floor": 3,
+      "amountManwon": 199000,
+      "buildYear": 1992,
+      "dealDate": "2026-11-23",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
       "apt": "시범현대",
       "umd": "서현동",
       "areaM2": 84.95,
@@ -1205,7 +1231,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1907,7 +1933,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -4029,1629 +4055,17 @@ window.REALTY_DATA = {
       "isNew": false
     },
     {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(동신3)",
-      "umd": "이매동",
-      "areaM2": 84.6,
-      "floor": 13,
-      "amountManwon": 197700,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을5단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 101.06,
-      "floor": 30,
-      "amountManwon": 209300,
-      "buildYear": 2009,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 13,
-      "amountManwon": 149000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(현대)",
-      "umd": "야탑동",
-      "areaM2": 84.79,
-      "floor": 1,
-      "amountManwon": 148000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-23",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교퍼스트힐푸르지오1단지",
-      "umd": "대장동",
-      "areaM2": 84.97,
-      "floor": 7,
-      "amountManwon": 136000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(삼환)",
-      "umd": "서현동",
-      "areaM2": 84.16,
-      "floor": 6,
-      "amountManwon": 120000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-28",
+      "region": "평촌",
+      "code": "41173",
+      "apt": "미륭",
+      "umd": "비산동",
+      "areaM2": 82.68,
+      "floor": 9,
+      "amountManwon": 62100,
+      "buildYear": 1979,
+      "dealDate": "2026-12-15",
       "dealType": "직거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을5단지(주공)",
-      "umd": "백현동",
-      "areaM2": 84.98,
-      "floor": 11,
-      "amountManwon": 280000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(현대)",
-      "umd": "야탑동",
-      "areaM2": 84.97,
-      "floor": 6,
-      "amountManwon": 161000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-31",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(금호1)",
-      "umd": "수내동",
-      "areaM2": 84.9,
-      "floor": 8,
-      "amountManwon": 230000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-31",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(청구)",
-      "umd": "이매동",
-      "areaM2": 101.89,
-      "floor": 4,
-      "amountManwon": 227000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-31",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교푸르지오그랑블",
-      "umd": "백현동",
-      "areaM2": 98.99,
-      "floor": 10,
-      "amountManwon": 310000,
-      "buildYear": 2011,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "야탑진흥더블파크",
-      "umd": "야탑동",
-      "areaM2": 84.93,
-      "floor": 8,
-      "amountManwon": 153000,
-      "buildYear": 2005,
-      "dealDate": "2026-07-20",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을3단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 84.71,
-      "floor": 23,
-      "amountManwon": 180500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-25",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교더샵포레스트12단지",
-      "umd": "대장동",
-      "areaM2": 84.99,
-      "floor": 11,
-      "amountManwon": 140000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "상록마을(우성)1",
-      "umd": "정자동",
-      "areaM2": 84.97,
-      "floor": 13,
-      "amountManwon": 238000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-28",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을4단지(주공)",
-      "umd": "삼평동",
-      "areaM2": 84.69,
-      "floor": 15,
-      "amountManwon": 219000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-28",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "푸른마을(벽산)",
-      "umd": "수내동",
-      "areaM2": 84.72,
-      "floor": 2,
-      "amountManwon": 191000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-28",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(럭키)",
-      "umd": "서현동",
-      "areaM2": 84.7,
-      "floor": 14,
-      "amountManwon": 170000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-17",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교풍경채어바니티(5단지)",
-      "umd": "대장동",
-      "areaM2": 84.97,
-      "floor": 2,
-      "amountManwon": 145000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(3단지)(한일)",
-      "umd": "정자동",
-      "areaM2": 84.92,
-      "floor": 5,
-      "amountManwon": 188000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "파크타운(대림)",
-      "umd": "수내동",
-      "areaM2": 101.91,
-      "floor": 7,
-      "amountManwon": 235000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을8단지(대림)",
-      "umd": "백현동",
-      "areaM2": 101.46,
-      "floor": 9,
-      "amountManwon": 250000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-27",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(동아)",
-      "umd": "서현동",
-      "areaM2": 84.72,
-      "floor": 4,
-      "amountManwon": 184800,
-      "buildYear": 1992,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을5단지(주공)",
-      "umd": "백현동",
-      "areaM2": 84.91,
-      "floor": 8,
-      "amountManwon": 269000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "탑마을(경남)1",
-      "umd": "야탑동",
-      "areaM2": 84.91,
-      "floor": 1,
-      "amountManwon": 145000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(3단지)(한일)",
-      "umd": "정자동",
-      "areaM2": 84.92,
-      "floor": 9,
-      "amountManwon": 186500,
-      "buildYear": 1993,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "상록마을(우성)1",
-      "umd": "정자동",
-      "areaM2": 84.97,
-      "floor": 5,
-      "amountManwon": 241000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "정든마을(6단지)(한진)",
-      "umd": "정자동",
-      "areaM2": 99.6,
-      "floor": 2,
-      "amountManwon": 200000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "상록마을(라이프2차)",
-      "umd": "정자동",
-      "areaM2": 84.78,
-      "floor": 16,
-      "amountManwon": 207000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(금강)",
-      "umd": "이매동",
-      "areaM2": 84.42,
-      "floor": 14,
-      "amountManwon": 190000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(한신)",
-      "umd": "이매동",
-      "areaM2": 84.9,
-      "floor": 16,
-      "amountManwon": 195700,
-      "buildYear": 1992,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을11단지(힐스테이트)",
-      "umd": "판교동",
-      "areaM2": 101.76,
-      "floor": 13,
-      "amountManwon": 182000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한양",
-      "umd": "서현동",
-      "areaM2": 84.93,
-      "floor": 8,
-      "amountManwon": 228000,
-      "buildYear": 1991,
-      "dealDate": "2026-07-24",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교풍경채어바니티(7단지)",
-      "umd": "대장동",
-      "areaM2": 84.97,
-      "floor": 8,
-      "amountManwon": 133000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-17",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(1단지)(청구)",
-      "umd": "정자동",
-      "areaM2": 84.96,
-      "floor": 12,
-      "amountManwon": 180000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-23",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을1단지(판교신미주)",
-      "umd": "삼평동",
-      "areaM2": 83.7,
-      "floor": 10,
-      "amountManwon": 196000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-23",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(현대)",
-      "umd": "야탑동",
-      "areaM2": 84.79,
-      "floor": 14,
-      "amountManwon": 168500,
-      "buildYear": 1993,
-      "dealDate": "2026-07-23",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을1단지(판교신미주)",
-      "umd": "삼평동",
-      "areaM2": 83.46,
-      "floor": 9,
-      "amountManwon": 194500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-23",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한양",
-      "umd": "서현동",
-      "areaM2": 84.99,
-      "floor": 26,
-      "amountManwon": 228000,
-      "buildYear": 1991,
-      "dealDate": "2026-07-22",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 10,
-      "amountManwon": 145000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-22",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을3단지(주공)",
-      "umd": "삼평동",
-      "areaM2": 84.69,
-      "floor": 5,
-      "amountManwon": 235000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-21",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(3단지)(한일)",
-      "umd": "정자동",
-      "areaM2": 84.92,
-      "floor": 13,
-      "amountManwon": 189000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-21",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(2단지)(엘지)",
-      "umd": "구미동",
-      "areaM2": 101.85,
-      "floor": 7,
-      "amountManwon": 162000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-21",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "THESHARP판교퍼스트파크",
-      "umd": "백현동",
-      "areaM2": 84.8,
-      "floor": 12,
-      "amountManwon": 159000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-21",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "분당하우스토리",
-      "umd": "금곡동",
-      "areaM2": 84.68,
-      "floor": 13,
-      "amountManwon": 145000,
-      "buildYear": 2004,
-      "dealDate": "2026-07-20",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을9단지(한림풀에버)",
-      "umd": "판교동",
-      "areaM2": 85.0,
-      "floor": 9,
-      "amountManwon": 185000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "산운마을13단지(태영)",
-      "umd": "운중동",
-      "areaM2": 101.67,
-      "floor": 23,
-      "amountManwon": 185000,
-      "buildYear": 2010,
-      "dealDate": "2026-07-20",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "아름마을(선경)",
-      "umd": "이매동",
-      "areaM2": 83.58,
-      "floor": 7,
-      "amountManwon": 206000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을1단지(판교신미주)",
-      "umd": "삼평동",
-      "areaM2": 82.79,
-      "floor": 9,
-      "amountManwon": 209000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-20",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "탑마을(대우)",
-      "umd": "야탑동",
-      "areaM2": 101.76,
-      "floor": 11,
-      "amountManwon": 171000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-20",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "산운마을5단지(한성필하우스)",
-      "umd": "운중동",
-      "areaM2": 84.81,
-      "floor": 8,
-      "amountManwon": 185000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-19",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을2단지(이지더원)",
-      "umd": "삼평동",
-      "areaM2": 84.28,
-      "floor": 4,
-      "amountManwon": 180000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-18",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 9,
-      "amountManwon": 151000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-17",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(금호1)",
-      "umd": "수내동",
-      "areaM2": 84.9,
-      "floor": 10,
-      "amountManwon": 239000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-18",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(임광)",
-      "umd": "서현동",
-      "areaM2": 101.34,
-      "floor": 12,
-      "amountManwon": 179000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-17",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을2단지",
-      "umd": "백현동",
-      "areaM2": 84.5,
-      "floor": 3,
-      "amountManwon": 280000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-17",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 3,
-      "amountManwon": 151000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-16",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "청솔마을(한라)",
-      "umd": "금곡동",
-      "areaM2": 84.39,
-      "floor": 14,
-      "amountManwon": 190000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-16",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "탑마을(기산)1",
-      "umd": "야탑동",
-      "areaM2": 101.91,
-      "floor": 5,
-      "amountManwon": 172000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-16",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "푸른마을(신성)",
-      "umd": "수내동",
-      "areaM2": 84.72,
-      "floor": 20,
-      "amountManwon": 194500,
-      "buildYear": 1992,
-      "dealDate": "2026-07-16",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(성지)",
-      "umd": "이매동",
-      "areaM2": 84.9,
-      "floor": 3,
-      "amountManwon": 198800,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(2단지)(청구)",
-      "umd": "수내동",
-      "areaM2": 84.6,
-      "floor": 8,
-      "amountManwon": 226500,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한신",
-      "umd": "서현동",
-      "areaM2": 84.69,
-      "floor": 1,
-      "amountManwon": 215000,
-      "buildYear": 1991,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(금호1)",
-      "umd": "수내동",
-      "areaM2": 84.9,
-      "floor": 9,
-      "amountManwon": 220000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "아름마을(태영)",
-      "umd": "이매동",
-      "areaM2": 101.85,
-      "floor": 12,
-      "amountManwon": 181000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을5단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 84.51,
-      "floor": 28,
-      "amountManwon": 193000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "샛별마을(우방)",
-      "umd": "분당동",
-      "areaM2": 101.96,
-      "floor": 6,
-      "amountManwon": 194500,
-      "buildYear": 1994,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "까치마을(1단지)(대우롯데선경)",
-      "umd": "구미동",
-      "areaM2": 84.79,
-      "floor": 5,
-      "amountManwon": 190500,
-      "buildYear": 1995,
-      "dealDate": "2026-07-06",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "이매촌(청구)",
-      "umd": "이매동",
-      "areaM2": 84.99,
-      "floor": 14,
-      "amountManwon": 221000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "파크타운(서안)",
-      "umd": "수내동",
-      "areaM2": 84.6,
-      "floor": 8,
-      "amountManwon": 219000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "파크타운(대림)",
-      "umd": "수내동",
-      "areaM2": 101.84,
-      "floor": 4,
-      "amountManwon": 235000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을5단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 101.06,
-      "floor": 1,
-      "amountManwon": 179000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "정든마을(2단지)(동아)",
-      "umd": "정자동",
-      "areaM2": 84.97,
-      "floor": 12,
-      "amountManwon": 177000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(5단지)(한양515-529)",
-      "umd": "수내동",
-      "areaM2": 101.93,
-      "floor": 16,
-      "amountManwon": 232000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-15",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 5,
-      "amountManwon": 148000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-11",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(2단지)(엘지)",
-      "umd": "구미동",
-      "areaM2": 84.82,
-      "floor": 6,
-      "amountManwon": 149000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "파크타운(서안)",
-      "umd": "수내동",
-      "areaM2": 101.91,
-      "floor": 8,
-      "amountManwon": 230000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-14",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을2단지(이지더원)",
-      "umd": "삼평동",
-      "areaM2": 84.28,
-      "floor": 13,
-      "amountManwon": 199000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-13",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(5단지)(청구)",
-      "umd": "구미동",
-      "areaM2": 85.0,
-      "floor": 13,
-      "amountManwon": 149900,
-      "buildYear": 1995,
-      "dealDate": "2026-07-13",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교더샵포레스트12단지",
-      "umd": "대장동",
-      "areaM2": 84.99,
-      "floor": 15,
-      "amountManwon": 145000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-13",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(임광)",
-      "umd": "서현동",
-      "areaM2": 101.34,
-      "floor": 10,
-      "amountManwon": 177000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-08",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "SK-VIEW",
-      "umd": "야탑동",
-      "areaM2": 84.94,
-      "floor": 3,
-      "amountManwon": 92500,
-      "buildYear": 2003,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을6단지(주공)",
-      "umd": "백현동",
-      "areaM2": 84.98,
-      "floor": 16,
-      "amountManwon": 265000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-11",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을5단지(주공)",
-      "umd": "백현동",
-      "areaM2": 84.91,
-      "floor": 10,
-      "amountManwon": 250000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-11",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을1단지(파라곤)",
-      "umd": "판교동",
-      "areaM2": 101.06,
-      "floor": 11,
-      "amountManwon": 187500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-11",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을3단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 84.51,
-      "floor": 30,
-      "amountManwon": 176000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-11",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한신",
-      "umd": "서현동",
-      "areaM2": 84.69,
-      "floor": 10,
-      "amountManwon": 223000,
-      "buildYear": 1991,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범한신",
-      "umd": "서현동",
-      "areaM2": 84.69,
-      "floor": 7,
-      "amountManwon": 239500,
-      "buildYear": 1991,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "시범우성",
-      "umd": "서현동",
-      "areaM2": 84.6,
-      "floor": 3,
-      "amountManwon": 210000,
-      "buildYear": 1991,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을5단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 84.51,
-      "floor": 8,
-      "amountManwon": 189500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "청솔마을(유천)",
-      "umd": "금곡동",
-      "areaM2": 84.6,
-      "floor": 24,
-      "amountManwon": 193500,
-      "buildYear": 1995,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "탑마을(선경)1",
-      "umd": "야탑동",
-      "areaM2": 101.76,
-      "floor": 2,
-      "amountManwon": 167000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(동아)",
-      "umd": "서현동",
-      "areaM2": 101.82,
-      "floor": 6,
-      "amountManwon": 185000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "백현마을5단지(주공)",
-      "umd": "백현동",
-      "areaM2": 84.98,
-      "floor": 11,
-      "amountManwon": 269000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(코오롱)1",
-      "umd": "야탑동",
-      "areaM2": 84.6,
-      "floor": 16,
-      "amountManwon": 164000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-08",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교풍경채어바니티(7단지)",
-      "umd": "대장동",
-      "areaM2": 85.0,
-      "floor": 14,
-      "amountManwon": 143000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-09",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "양지마을(2단지)(청구)",
-      "umd": "수내동",
-      "areaM2": 84.99,
-      "floor": 10,
-      "amountManwon": 235000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-07",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "무지개(1단지)(대림)",
-      "umd": "구미동",
-      "areaM2": 84.97,
-      "floor": 12,
-      "amountManwon": 144700,
-      "buildYear": 1995,
-      "dealDate": "2026-07-08",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을1단지(파라곤)",
-      "umd": "판교동",
-      "areaM2": 101.12,
-      "floor": 6,
-      "amountManwon": 184000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-08",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교더샵포레스트12단지",
-      "umd": "대장동",
-      "areaM2": 84.99,
-      "floor": 14,
-      "amountManwon": 130000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-02",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "푸른마을(벽산)",
-      "umd": "수내동",
-      "areaM2": 84.72,
-      "floor": 11,
-      "amountManwon": 200000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-07",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(대우)",
-      "umd": "서현동",
-      "areaM2": 84.7,
-      "floor": 2,
-      "amountManwon": 154000,
-      "buildYear": 1994,
-      "dealDate": "2026-07-07",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을1단지(판교신미주)",
-      "umd": "삼평동",
-      "areaM2": 82.79,
-      "floor": 9,
-      "amountManwon": 180000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-07",
-      "dealType": "직거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(현대)",
-      "umd": "야탑동",
-      "areaM2": 84.79,
-      "floor": 3,
-      "amountManwon": 160000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-06",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "봇들마을1단지(판교신미주)",
-      "umd": "삼평동",
-      "areaM2": 82.79,
-      "floor": 11,
-      "amountManwon": 204000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "탑마을(대우)",
-      "umd": "야탑동",
-      "areaM2": 101.76,
-      "floor": 6,
-      "amountManwon": 165000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교풍경채어바니티(5단지)",
-      "umd": "대장동",
-      "areaM2": 84.97,
-      "floor": 14,
-      "amountManwon": 149000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "아름마을(한성)",
-      "umd": "이매동",
-      "areaM2": 83.64,
-      "floor": 1,
-      "amountManwon": 160000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(2단지)(LG)",
-      "umd": "정자동",
-      "areaM2": 101.85,
-      "floor": 9,
-      "amountManwon": 183000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-04",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장미마을(동부)",
-      "umd": "야탑동",
-      "areaM2": 84.99,
-      "floor": 12,
-      "amountManwon": 157000,
-      "buildYear": 1993,
-      "dealDate": "2026-07-03",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "까치마을(4단지)(롯데)",
-      "umd": "구미동",
-      "areaM2": 84.79,
-      "floor": 15,
-      "amountManwon": 193000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-03",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(1단지)(청구)",
-      "umd": "정자동",
-      "areaM2": 101.99,
-      "floor": 14,
-      "amountManwon": 188500,
-      "buildYear": 1994,
-      "dealDate": "2026-07-03",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교알파리움1단지",
-      "umd": "백현동",
-      "areaM2": 96.15,
-      "floor": 11,
-      "amountManwon": 250000,
-      "buildYear": 2015,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "산운마을5단지(한성필하우스)",
-      "umd": "운중동",
-      "areaM2": 84.82,
-      "floor": 10,
-      "amountManwon": 194500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-02",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "산운마을4단지(리가)",
-      "umd": "운중동",
-      "areaM2": 84.85,
-      "floor": 11,
-      "amountManwon": 161500,
-      "buildYear": 2009,
-      "dealDate": "2026-07-02",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "아름마을(삼호)",
-      "umd": "이매동",
-      "areaM2": 84.84,
-      "floor": 9,
-      "amountManwon": 179000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "효자촌(임광)",
-      "umd": "서현동",
-      "areaM2": 101.34,
-      "floor": 1,
-      "amountManwon": 165000,
-      "buildYear": 1992,
-      "dealDate": "2026-07-02",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교원마을3단지(푸르지오)",
-      "umd": "판교동",
-      "areaM2": 101.27,
-      "floor": 29,
-      "amountManwon": 206000,
-      "buildYear": 2009,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "THESHARP판교퍼스트파크",
-      "umd": "백현동",
-      "areaM2": 84.8,
-      "floor": 21,
-      "amountManwon": 154000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "까치마을(1단지)(대우롯데선경)",
-      "umd": "구미동",
-      "areaM2": 84.79,
-      "floor": 18,
-      "amountManwon": 191000,
-      "buildYear": 1995,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "한솔마을(2단지)(LG)",
-      "umd": "정자동",
-      "areaM2": 101.85,
-      "floor": 5,
-      "amountManwon": 187500,
-      "buildYear": 1995,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "장안타운(건영)",
-      "umd": "분당동",
-      "areaM2": 85.0,
-      "floor": 11,
-      "amountManwon": 142500,
-      "buildYear": 1993,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "산운마을13단지(태영)",
-      "umd": "운중동",
-      "areaM2": 101.67,
-      "floor": 10,
-      "amountManwon": 180000,
-      "buildYear": 2010,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "정든마을(1단지)(동아)",
-      "umd": "정자동",
-      "areaM2": 101.99,
-      "floor": 10,
-      "amountManwon": 178500,
-      "buildYear": 1995,
-      "dealDate": "2026-07-01",
-      "dealType": "중개거래",
-      "isNew": false
-    },
-    {
-      "region": "분당",
-      "code": "41135",
-      "apt": "판교퍼스트힐푸르지오A2",
-      "umd": "대장동",
-      "areaM2": 84.85,
-      "floor": 4,
-      "amountManwon": 132000,
-      "buildYear": 2021,
-      "dealDate": "2026-07-10",
-      "dealType": "중개거래",
-      "isNew": false
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -5665,6 +4079,19 @@ window.REALTY_DATA = {
       "dealDate": "2026-12-02",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
+      "apt": "대광로제비앙",
+      "umd": "비산동",
+      "areaM2": 84.74,
+      "floor": 10,
+      "amountManwon": 66000,
+      "buildYear": 2017,
+      "dealDate": "2026-12-01",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -5734,15 +4161,15 @@ window.REALTY_DATA = {
     {
       "region": "평촌",
       "code": "41173",
-      "apt": "향촌롯데",
-      "umd": "평촌동",
-      "areaM2": 84.84,
-      "floor": 1,
-      "amountManwon": 150000,
-      "buildYear": 1993,
-      "dealDate": "2026-11-28",
+      "apt": "목련동아",
+      "umd": "호계동",
+      "areaM2": 99.02,
+      "floor": 12,
+      "amountManwon": 155600,
+      "buildYear": 1992,
+      "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "isNew": false
+      "isNew": true
     },
     {
       "region": "평촌",
@@ -6977,7 +5404,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10734,7 +9161,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10747,7 +9174,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-30",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10760,7 +9187,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10773,7 +9200,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10786,7 +9213,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10799,7 +9226,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10812,7 +9239,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10825,7 +9252,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10838,7 +9265,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10851,7 +9278,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10864,7 +9291,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10877,7 +9304,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10890,7 +9317,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10903,7 +9330,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10916,7 +9343,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10929,7 +9356,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10942,7 +9369,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10955,7 +9382,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10968,7 +9395,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10981,7 +9408,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10994,7 +9421,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11007,7 +9434,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11020,7 +9447,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11033,7 +9460,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11046,7 +9473,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11059,7 +9486,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11072,7 +9499,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11085,7 +9512,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11098,7 +9525,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11111,7 +9538,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11124,7 +9551,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11137,7 +9564,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11150,7 +9577,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-07-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11163,7 +9590,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11176,7 +9603,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11189,7 +9616,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11202,7 +9629,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11215,7 +9642,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11228,7 +9655,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11241,7 +9668,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11254,7 +9681,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11267,7 +9694,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11280,7 +9707,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11293,7 +9720,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11306,7 +9733,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11319,7 +9746,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11332,7 +9759,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11345,7 +9772,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11358,7 +9785,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-07-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11371,7 +9798,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11384,7 +9811,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11397,7 +9824,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11410,7 +9837,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11423,7 +9850,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11436,7 +9863,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11449,7 +9876,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11462,7 +9889,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11475,7 +9902,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11488,7 +9915,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-07-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11501,7 +9928,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-07-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11514,7 +9941,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11527,7 +9954,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11540,7 +9967,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11553,7 +9980,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11566,7 +9993,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11579,7 +10006,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-07-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11592,7 +10019,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11605,7 +10032,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11618,7 +10045,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11631,7 +10058,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11644,7 +10071,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11657,7 +10084,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11670,7 +10097,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11683,7 +10110,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11696,7 +10123,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11709,7 +10136,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11722,7 +10149,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11735,7 +10162,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11748,7 +10175,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11761,7 +10188,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11774,7 +10201,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11787,7 +10214,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11800,7 +10227,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11813,7 +10240,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-14",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11826,7 +10253,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11839,7 +10266,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11852,7 +10279,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11865,7 +10292,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11878,7 +10305,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11891,7 +10318,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11904,7 +10331,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11917,7 +10344,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11930,7 +10357,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11943,7 +10370,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11956,7 +10383,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11969,7 +10396,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11982,7 +10409,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -11995,7 +10422,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12008,7 +10435,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12021,7 +10448,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12034,7 +10461,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12047,7 +10474,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12060,7 +10487,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12073,7 +10500,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12086,7 +10513,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12099,7 +10526,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12112,7 +10539,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12125,7 +10552,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12138,7 +10565,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12151,7 +10578,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12164,7 +10591,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-07-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12177,7 +10604,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12190,7 +10617,7 @@ window.REALTY_DATA = {
       "buildYear": 2006,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12203,7 +10630,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12216,7 +10643,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-07-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12229,7 +10656,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-07-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12242,7 +10669,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12255,7 +10682,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12268,7 +10695,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12281,7 +10708,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12294,7 +10721,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12307,7 +10734,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12320,7 +10747,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12333,7 +10760,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12346,7 +10773,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12359,7 +10786,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12372,7 +10799,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12385,7 +10812,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12398,7 +10825,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12411,7 +10838,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12424,7 +10851,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12437,7 +10864,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12450,7 +10877,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12463,7 +10890,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12476,7 +10903,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12489,7 +10916,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12502,7 +10929,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12515,7 +10942,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12528,7 +10955,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-07-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12541,7 +10968,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12554,7 +10981,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-07-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12567,7 +10994,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-07-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12580,7 +11007,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12593,7 +11020,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12606,7 +11033,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12619,7 +11046,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12632,7 +11059,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12645,7 +11072,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12658,7 +11085,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12671,7 +11098,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-07-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12684,7 +11111,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-07-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12697,7 +11124,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12710,7 +11137,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12723,7 +11150,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12736,7 +11163,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12749,7 +11176,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-07-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12762,7 +11189,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-07-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12775,7 +11202,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12788,7 +11215,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12801,7 +11228,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12814,7 +11241,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12827,7 +11254,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12840,7 +11267,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-07-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12853,7 +11280,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12866,7 +11293,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12879,7 +11306,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-07-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12892,7 +11319,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12905,7 +11332,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12918,7 +11345,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-07-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12931,7 +11358,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-07-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12944,7 +11371,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-07-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12957,7 +11384,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-07-01",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -12970,7 +11397,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-07-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "과천",
@@ -13651,24 +12078,24 @@ window.REALTY_DATA = {
   ],
   "jeonse": {
     "분당": {
-      "ratioPct": 40.3,
-      "jeonseManwon": 76650,
+      "ratioPct": 40.0,
+      "jeonseManwon": 76000,
       "saleManwon": 190000,
-      "count": 1063
+      "count": 846
     },
     "평촌": {
-      "ratioPct": 57.6,
-      "jeonseManwon": 56140,
-      "saleManwon": 97500,
-      "count": 875
+      "ratioPct": 57.9,
+      "jeonseManwon": 56155,
+      "saleManwon": 97000,
+      "count": 812
     },
     "과천": {
       "ratioPct": 41.0,
       "jeonseManwon": 100000,
       "saleManwon": 243750,
-      "count": 255
+      "count": 256
     }
   },
   "watch": [],
-  "newCount": 178
+  "newCount": 5
 };
