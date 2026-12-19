@@ -1,12 +1,12 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-12-18 10:49",
-  "weekLabel": "2026년 12월 18일",
+  "generatedAt": "2026-12-19 10:44",
+  "weekLabel": "2026년 12월 19일",
   "capEok": 5.0,
-  "dataUpdated": "2026-12-18 10:49",
+  "dataUpdated": "2026-12-19 10:44",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
-  "byeollaeFit": 7,
+  "byeollaeFit": 8,
   "picks": [
     {
       "region": "남양주",
@@ -99,6 +99,21 @@ window.CHEONHO_WEEKLY = {
       "strategy": "전세끼고"
     },
     {
+      "region": "구리",
+      "apt": "원일(555)",
+      "umd": "수택동",
+      "areaM2": 58.32,
+      "floor": 1,
+      "buildYear": 1989,
+      "priceEok": 5.0,
+      "jeonseEok": 2.9,
+      "gapEok": 2.1,
+      "st": "구리역",
+      "min": 12,
+      "terr": "평지",
+      "strategy": "전세끼고"
+    },
+    {
       "region": "남양주",
       "apt": "제일",
       "umd": "다산동",
@@ -146,8 +161,8 @@ window.CHEONHO_WEEKLY = {
       "regulated": false,
       "saleMedEok": 8.0,
       "gapMedEok": 3.3,
-      "gapFit": 17,
-      "count": 680
+      "gapFit": 18,
+      "count": 687
     },
     {
       "group": "강동",
@@ -155,31 +170,31 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 14.3,
       "gapMedEok": 6.4,
       "gapFit": 4,
-      "count": 437
+      "count": 442
     },
     {
       "group": "송파",
       "regulated": true,
-      "saleMedEok": 20.2,
-      "gapMedEok": 9.7,
+      "saleMedEok": 20.0,
+      "gapMedEok": 9.6,
       "gapFit": 1,
-      "count": 442
+      "count": 443
     },
     {
       "group": "성남",
       "regulated": true,
       "saleMedEok": 10.5,
       "gapMedEok": 4.2,
-      "gapFit": 16,
-      "count": 460
+      "gapFit": 18,
+      "count": 468
     },
     {
       "group": "분당",
       "regulated": true,
-      "saleMedEok": 16.0,
+      "saleMedEok": 15.9,
       "gapMedEok": 7.2,
       "gapFit": 0,
-      "count": 493
+      "count": 501
     }
   ]
 };
