@@ -1,13 +1,13 @@
 /* 자동 생성 — 직접 수정 금지. 'ⓢ 천호 역세권 업데이트.bat' 실행 시 갱신됩니다. */
 window.CHEONHO_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-19 10:44",
+  "updatedAt": "2026-12-20 10:30",
   "anchor": "천호역(5·8호선)",
   "config": {
-    "monthsBack": 4,
-    "areaMin": 45.0,
     "capEok": 5.0,
-    "areaMax": 90.0
+    "areaMax": 90.0,
+    "areaMin": 45.0,
+    "monthsBack": 4
   },
   "items": [
     {
@@ -25,7 +25,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 23920,
       "jeonseSrc": "assume",
       "gapManwon": 22080,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -450,7 +450,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 46800,
       "jeonseSrc": "assume",
       "gapManwon": 43200,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -501,7 +501,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 128700,
       "jeonseSrc": "assume",
       "gapManwon": 118800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "송파",
@@ -7573,7 +7573,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 84700,
       "jeonseSrc": "assume",
       "gapManwon": 69300,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7624,7 +7624,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 77550,
       "jeonseSrc": "assume",
       "gapManwon": 63450,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7658,7 +7658,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 85525,
       "jeonseSrc": "assume",
       "gapManwon": 69975,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7760,7 +7760,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 46475,
       "jeonseSrc": "assume",
       "gapManwon": 38025,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -7896,7 +7896,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 42900,
       "jeonseSrc": "assume",
       "gapManwon": 35100,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "강동",
@@ -10667,23 +10667,6 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 57200,
       "jeonseSrc": "assume",
       "gapManwon": 46800,
-      "isNew": false
-    },
-    {
-      "group": "강동",
-      "region": "강동",
-      "code": "11740",
-      "apt": "청원파크빌3",
-      "umd": "길동",
-      "areaM2": 84.15,
-      "floor": 3,
-      "amountManwon": 74000,
-      "buildYear": 2006,
-      "dealDate": "2026-10-15",
-      "dealType": "중개거래",
-      "jeonseManwon": 40700,
-      "jeonseSrc": "assume",
-      "gapManwon": 33300,
       "isNew": false
     },
     {
@@ -15121,7 +15104,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 58800,
       "jeonseSrc": "assume",
       "gapManwon": 39200,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15155,7 +15138,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 69600,
       "jeonseSrc": "assume",
       "gapManwon": 46400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -15858,23 +15841,6 @@ window.CHEONHO_DATA = {
       "group": "성남",
       "region": "성남수정",
       "code": "41131",
-      "apt": "셀레스빌",
-      "umd": "신흥동",
-      "areaM2": 84.59,
-      "floor": 11,
-      "amountManwon": 60000,
-      "buildYear": 2007,
-      "dealDate": "2026-11-07",
-      "dealType": "중개거래",
-      "jeonseManwon": 36000,
-      "jeonseSrc": "assume",
-      "gapManwon": 24000,
-      "isNew": false
-    },
-    {
-      "group": "성남",
-      "region": "성남수정",
-      "code": "41131",
       "apt": "산성역포레스티아",
       "umd": "신흥동",
       "areaM2": 84.92,
@@ -16107,7 +16073,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 25200,
       "jeonseSrc": "assume",
       "gapManwon": 16800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -16804,7 +16770,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 25200,
       "jeonseSrc": "assume",
       "gapManwon": 16800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -16923,23 +16889,6 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 138000,
       "jeonseSrc": "assume",
       "gapManwon": 92000,
-      "isNew": false
-    },
-    {
-      "group": "성남",
-      "region": "성남수정",
-      "code": "41131",
-      "apt": "셀레스빌",
-      "umd": "신흥동",
-      "areaM2": 84.59,
-      "floor": 12,
-      "amountManwon": 65000,
-      "buildYear": 2007,
-      "dealDate": "2026-10-14",
-      "dealType": "중개거래",
-      "jeonseManwon": 39000,
-      "jeonseSrc": "assume",
-      "gapManwon": 26000,
       "isNew": false
     },
     {
@@ -18555,7 +18504,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 64680,
       "jeonseSrc": "assume",
       "gapManwon": 43120,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -19252,7 +19201,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 21000,
       "jeonseSrc": "assume",
       "gapManwon": 14000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -20391,7 +20340,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 32100,
       "jeonseSrc": "assume",
       "gapManwon": 21400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -20833,7 +20782,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 25200,
       "jeonseSrc": "assume",
       "gapManwon": 16800,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "성남",
@@ -23026,7 +22975,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 44080,
       "jeonseSrc": "assume",
       "gapManwon": 31920,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23043,7 +22992,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 28710,
       "jeonseSrc": "assume",
       "gapManwon": 20790,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23111,7 +23060,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 30450,
       "jeonseSrc": "assume",
       "gapManwon": 22050,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23230,7 +23179,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 44660,
       "jeonseSrc": "assume",
       "gapManwon": 32340,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -23315,7 +23264,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 37120,
       "jeonseSrc": "assume",
       "gapManwon": 26880,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -27973,7 +27922,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 41180,
       "jeonseSrc": "assume",
       "gapManwon": 29820,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -27990,7 +27939,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 45820,
       "jeonseSrc": "assume",
       "gapManwon": 33180,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "별내선",
@@ -34773,7 +34722,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 84150,
       "jeonseSrc": "assume",
       "gapManwon": 68850,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -34790,7 +34739,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 97350,
       "jeonseSrc": "assume",
       "gapManwon": 79650,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -34841,7 +34790,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 93500,
       "jeonseSrc": "assume",
       "gapManwon": 76500,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -34909,7 +34858,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 84700,
       "jeonseSrc": "assume",
       "gapManwon": 69300,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -35368,7 +35317,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 80850,
       "jeonseSrc": "assume",
       "gapManwon": 66150,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -35742,7 +35691,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 84975,
       "jeonseSrc": "assume",
       "gapManwon": 69525,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -35912,7 +35861,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 66000,
       "jeonseSrc": "assume",
       "gapManwon": 54000,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -36252,7 +36201,7 @@ window.CHEONHO_DATA = {
       "jeonseManwon": 72600,
       "jeonseSrc": "assume",
       "gapManwon": 59400,
-      "isNew": true
+      "isNew": false
     },
     {
       "group": "분당",
@@ -43217,12 +43166,12 @@ window.CHEONHO_DATA = {
     "강동": {
       "ratioPct": null,
       "jeonseManwon": 0,
-      "saleManwon": 142675
+      "saleManwon": 142850
     },
     "성남수정": {
       "ratioPct": null,
       "jeonseManwon": 0,
-      "saleManwon": 130000
+      "saleManwon": 130750
     },
     "성남중원": {
       "ratioPct": null,
@@ -43245,5 +43194,5 @@ window.CHEONHO_DATA = {
       "saleManwon": 159000
     }
   },
-  "newCount": 31
+  "newCount": 0
 };
