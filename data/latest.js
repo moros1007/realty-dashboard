@@ -1,13 +1,14 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-18 10:48",
+  "updatedAt": "2026-12-20 10:29",
   "config": {
     "areaMax": 102.0,
-    "priceMaxEok": 16,
-    "areaMin": 80.0
+    "areaMin": 80.0,
+    "priceMaxEok": 16
   },
   "myHome": {
+    "addr": "성남시 수정구 신흥동",
     "label": "산성역자이푸르지오",
     "items": [
       {
@@ -838,8 +839,7 @@ window.REALTY_DATA = {
         "dealDate": "2026-07-03",
         "dealType": "중개거래"
       }
-    ],
-    "addr": "성남시 수정구 신흥동"
+    ]
   },
   "items": [
     {
@@ -853,7 +853,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-12-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -866,7 +866,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-12-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -880,6 +880,45 @@ window.REALTY_DATA = {
       "dealDate": "2026-12-02",
       "dealType": "중개거래",
       "isNew": false
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "효자촌(삼환)",
+      "umd": "서현동",
+      "areaM2": 84.16,
+      "floor": 3,
+      "amountManwon": 177000,
+      "buildYear": 1992,
+      "dealDate": "2026-12-14",
+      "dealType": "중개거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "아름마을(건영)",
+      "umd": "이매동",
+      "areaM2": 101.85,
+      "floor": 9,
+      "amountManwon": 182500,
+      "buildYear": 1992,
+      "dealDate": "2026-12-11",
+      "dealType": "직거래",
+      "isNew": true
+    },
+    {
+      "region": "분당",
+      "code": "41135",
+      "apt": "THESHARP판교퍼스트파크",
+      "umd": "백현동",
+      "areaM2": 84.95,
+      "floor": 22,
+      "amountManwon": 170000,
+      "buildYear": 2021,
+      "dealDate": "2026-12-12",
+      "dealType": "중개거래",
+      "isNew": true
     },
     {
       "region": "분당",
@@ -5754,7 +5793,7 @@ window.REALTY_DATA = {
       "buildYear": 1979,
       "dealDate": "2026-12-15",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5767,7 +5806,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-12-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5780,7 +5819,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-12-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5793,7 +5832,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-12-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5805,6 +5844,19 @@ window.REALTY_DATA = {
       "amountManwon": 77000,
       "buildYear": 2000,
       "dealDate": "2026-12-08",
+      "dealType": "중개거래",
+      "isNew": false
+    },
+    {
+      "region": "평촌",
+      "code": "41173",
+      "apt": "비산힐스테이트",
+      "umd": "비산동",
+      "areaM2": 82.2,
+      "floor": 12,
+      "amountManwon": 79000,
+      "buildYear": 2005,
+      "dealDate": "2026-12-02",
       "dealType": "중개거래",
       "isNew": true
     },
@@ -5819,7 +5871,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-12-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5832,7 +5884,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-12-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5845,7 +5897,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5858,7 +5910,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-11-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5871,7 +5923,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5884,7 +5936,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5897,7 +5949,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5910,7 +5962,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5923,7 +5975,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5936,7 +5988,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5949,7 +6001,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5962,7 +6014,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-11-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5975,7 +6027,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -5988,7 +6040,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6001,7 +6053,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6014,7 +6066,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6027,7 +6079,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6040,7 +6092,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6053,7 +6105,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6066,7 +6118,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-11-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6079,7 +6131,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6092,7 +6144,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6105,7 +6157,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6118,7 +6170,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6131,7 +6183,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6144,7 +6196,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6157,7 +6209,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6170,7 +6222,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6183,7 +6235,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6196,7 +6248,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6209,7 +6261,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6222,7 +6274,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6235,7 +6287,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6248,7 +6300,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6261,7 +6313,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6274,7 +6326,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6287,7 +6339,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6300,7 +6352,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6313,7 +6365,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6326,7 +6378,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6339,7 +6391,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6352,7 +6404,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6365,7 +6417,7 @@ window.REALTY_DATA = {
       "buildYear": 2018,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6378,7 +6430,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6391,7 +6443,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6404,7 +6456,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6417,7 +6469,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6430,7 +6482,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6443,7 +6495,7 @@ window.REALTY_DATA = {
       "buildYear": 2006,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6456,7 +6508,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6469,7 +6521,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6482,7 +6534,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6495,7 +6547,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6508,7 +6560,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6521,7 +6573,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6534,7 +6586,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6547,7 +6599,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-11-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6560,7 +6612,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-11-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6573,7 +6625,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6586,7 +6638,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6599,7 +6651,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6612,7 +6664,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6625,7 +6677,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6638,7 +6690,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6651,7 +6703,7 @@ window.REALTY_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6664,7 +6716,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6677,7 +6729,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6690,7 +6742,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6703,7 +6755,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6716,7 +6768,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6729,7 +6781,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-11-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6742,7 +6794,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6755,7 +6807,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6768,7 +6820,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6781,7 +6833,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6794,7 +6846,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6807,7 +6859,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6820,7 +6872,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6833,7 +6885,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6846,7 +6898,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-11-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6859,7 +6911,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6872,7 +6924,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6885,7 +6937,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6898,7 +6950,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6911,7 +6963,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6924,7 +6976,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6937,7 +6989,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-11-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6950,7 +7002,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6963,7 +7015,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6976,7 +7028,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -6989,7 +7041,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7002,7 +7054,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7015,7 +7067,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7028,7 +7080,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7041,7 +7093,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7054,7 +7106,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-11-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7067,7 +7119,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7080,7 +7132,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7093,7 +7145,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7106,7 +7158,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7119,7 +7171,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7132,7 +7184,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7145,7 +7197,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7158,7 +7210,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7171,7 +7223,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7184,7 +7236,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7197,7 +7249,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7210,7 +7262,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7223,7 +7275,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-11-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7236,7 +7288,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7249,7 +7301,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7262,7 +7314,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7275,7 +7327,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7288,7 +7340,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7301,7 +7353,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7314,7 +7366,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7327,7 +7379,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7340,7 +7392,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7353,7 +7405,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7366,7 +7418,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7379,7 +7431,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7392,7 +7444,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7405,7 +7457,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7418,7 +7470,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7431,7 +7483,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7444,7 +7496,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7457,7 +7509,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7470,7 +7522,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7483,7 +7535,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7496,7 +7548,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7509,7 +7561,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7522,7 +7574,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7535,7 +7587,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7548,7 +7600,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7561,7 +7613,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7574,7 +7626,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7587,7 +7639,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7600,7 +7652,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-10-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7613,7 +7665,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7626,7 +7678,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-10-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7639,7 +7691,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7652,7 +7704,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7665,7 +7717,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7678,7 +7730,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7691,7 +7743,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7704,7 +7756,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7717,7 +7769,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7730,7 +7782,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7743,7 +7795,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7756,7 +7808,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7769,7 +7821,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7782,7 +7834,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7795,7 +7847,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7808,7 +7860,7 @@ window.REALTY_DATA = {
       "buildYear": 2025,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7821,7 +7873,7 @@ window.REALTY_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7834,7 +7886,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7847,7 +7899,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7860,7 +7912,7 @@ window.REALTY_DATA = {
       "buildYear": 2025,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7873,7 +7925,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7886,7 +7938,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7899,7 +7951,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7912,7 +7964,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7925,7 +7977,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7938,7 +7990,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7951,7 +8003,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7964,7 +8016,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7977,7 +8029,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -7990,7 +8042,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-10-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8003,7 +8055,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8016,7 +8068,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8029,7 +8081,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8042,7 +8094,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-10-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8055,7 +8107,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8068,7 +8120,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8081,7 +8133,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8094,7 +8146,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8107,7 +8159,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8120,7 +8172,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8133,7 +8185,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8146,7 +8198,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8159,7 +8211,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8172,7 +8224,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8185,7 +8237,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8198,7 +8250,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-10-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8211,7 +8263,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8224,7 +8276,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8237,7 +8289,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8250,7 +8302,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8263,7 +8315,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8276,7 +8328,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8289,7 +8341,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-10-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8302,7 +8354,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8315,7 +8367,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8328,7 +8380,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8341,7 +8393,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8354,7 +8406,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8367,7 +8419,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8380,7 +8432,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8393,7 +8445,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8406,7 +8458,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8419,7 +8471,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8432,7 +8484,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8445,7 +8497,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-10-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8458,7 +8510,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8471,7 +8523,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8484,7 +8536,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8497,7 +8549,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-10-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8510,7 +8562,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8523,7 +8575,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8536,7 +8588,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8549,7 +8601,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8562,7 +8614,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8575,7 +8627,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8588,7 +8640,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8601,7 +8653,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-10-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8614,7 +8666,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8627,7 +8679,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8640,7 +8692,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-10-02",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8653,7 +8705,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-10-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8666,7 +8718,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8679,7 +8731,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-09-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8692,7 +8744,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8705,7 +8757,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8718,7 +8770,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-30",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8731,7 +8783,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8744,7 +8796,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8757,7 +8809,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8770,7 +8822,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-09-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8783,7 +8835,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8796,7 +8848,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8809,7 +8861,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8822,7 +8874,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8835,7 +8887,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8848,7 +8900,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8861,7 +8913,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8874,7 +8926,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8887,7 +8939,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8900,7 +8952,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-09-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8913,7 +8965,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8926,7 +8978,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8939,7 +8991,7 @@ window.REALTY_DATA = {
       "buildYear": 2025,
       "dealDate": "2026-09-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8952,7 +9004,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8965,7 +9017,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8978,7 +9030,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -8991,7 +9043,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9004,7 +9056,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-16",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9017,7 +9069,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9030,7 +9082,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9043,7 +9095,7 @@ window.REALTY_DATA = {
       "buildYear": 2013,
       "dealDate": "2026-09-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9056,7 +9108,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9069,7 +9121,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9082,7 +9134,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9095,7 +9147,7 @@ window.REALTY_DATA = {
       "buildYear": 2006,
       "dealDate": "2026-09-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9108,7 +9160,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9121,7 +9173,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9134,7 +9186,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9147,7 +9199,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9160,7 +9212,7 @@ window.REALTY_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9173,7 +9225,7 @@ window.REALTY_DATA = {
       "buildYear": 1996,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9186,7 +9238,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9199,7 +9251,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9212,7 +9264,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-09-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9225,7 +9277,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9238,7 +9290,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9251,7 +9303,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-09-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9264,7 +9316,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9277,7 +9329,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9290,7 +9342,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9303,7 +9355,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-09-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9316,7 +9368,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9329,7 +9381,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9342,7 +9394,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-09-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9355,7 +9407,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9368,7 +9420,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9381,7 +9433,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9394,7 +9446,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-09-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9407,7 +9459,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9420,7 +9472,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9433,7 +9485,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-08-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9446,7 +9498,7 @@ window.REALTY_DATA = {
       "buildYear": 2004,
       "dealDate": "2026-08-31",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9459,7 +9511,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-08-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9472,7 +9524,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-08-31",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9485,7 +9537,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-08-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9498,7 +9550,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-08-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9511,7 +9563,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-08-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9524,7 +9576,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9537,7 +9589,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-29",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9550,7 +9602,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9563,7 +9615,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9576,7 +9628,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-08-28",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9589,7 +9641,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-08-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9602,7 +9654,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9615,7 +9667,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-27",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9628,7 +9680,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9641,7 +9693,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-08-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9654,7 +9706,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-08-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9667,7 +9719,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-25",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9680,7 +9732,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-08-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9693,7 +9745,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-08-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9706,7 +9758,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9719,7 +9771,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-08-24",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9732,7 +9784,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9745,7 +9797,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9758,7 +9810,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9771,7 +9823,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9784,7 +9836,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9797,7 +9849,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9810,7 +9862,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9823,7 +9875,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9836,7 +9888,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9849,7 +9901,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-22",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9862,7 +9914,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9875,7 +9927,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-21",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9888,7 +9940,7 @@ window.REALTY_DATA = {
       "buildYear": 2016,
       "dealDate": "2026-08-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9901,7 +9953,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-08-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9914,7 +9966,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-08-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9927,7 +9979,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-08-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9940,7 +9992,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9953,7 +10005,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-19",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9966,7 +10018,7 @@ window.REALTY_DATA = {
       "buildYear": 2014,
       "dealDate": "2026-08-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9979,7 +10031,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-08-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -9992,7 +10044,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10005,7 +10057,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10018,7 +10070,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-08-18",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10031,7 +10083,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10044,7 +10096,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10057,7 +10109,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10070,7 +10122,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-08-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10083,7 +10135,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-17",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10096,7 +10148,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10109,7 +10161,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10122,7 +10174,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10135,7 +10187,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10148,7 +10200,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-15",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10161,7 +10213,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10174,7 +10226,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10187,7 +10239,7 @@ window.REALTY_DATA = {
       "buildYear": 2012,
       "dealDate": "2026-08-14",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10200,7 +10252,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10213,7 +10265,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10226,7 +10278,7 @@ window.REALTY_DATA = {
       "buildYear": 1998,
       "dealDate": "2026-08-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10239,7 +10291,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10252,7 +10304,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-08-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10265,7 +10317,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-13",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10278,7 +10330,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10291,7 +10343,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10304,7 +10356,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-08-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10317,7 +10369,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10330,7 +10382,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-12",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10343,7 +10395,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10356,7 +10408,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10369,7 +10421,7 @@ window.REALTY_DATA = {
       "buildYear": 2017,
       "dealDate": "2026-08-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10382,7 +10434,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-08-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10395,7 +10447,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-08-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10408,7 +10460,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10421,7 +10473,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-10",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10434,7 +10486,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10447,7 +10499,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10460,7 +10512,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10473,7 +10525,7 @@ window.REALTY_DATA = {
       "buildYear": 2022,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10486,7 +10538,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10499,7 +10551,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10512,7 +10564,7 @@ window.REALTY_DATA = {
       "buildYear": 2019,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10525,7 +10577,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10538,7 +10590,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10551,7 +10603,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10564,7 +10616,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10577,7 +10629,7 @@ window.REALTY_DATA = {
       "buildYear": 2005,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10590,7 +10642,7 @@ window.REALTY_DATA = {
       "buildYear": 1995,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10603,7 +10655,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10616,7 +10668,7 @@ window.REALTY_DATA = {
       "buildYear": 2015,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10629,7 +10681,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10642,7 +10694,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10655,7 +10707,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10668,7 +10720,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10681,7 +10733,7 @@ window.REALTY_DATA = {
       "buildYear": 1993,
       "dealDate": "2026-08-08",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10694,7 +10746,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10707,7 +10759,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10720,7 +10772,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10733,7 +10785,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10746,7 +10798,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10759,7 +10811,7 @@ window.REALTY_DATA = {
       "buildYear": 2001,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10772,7 +10824,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10785,7 +10837,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-08-05",
       "dealType": "직거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10798,7 +10850,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-07",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10811,7 +10863,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10824,7 +10876,7 @@ window.REALTY_DATA = {
       "buildYear": 2000,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10837,7 +10889,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10850,7 +10902,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10863,7 +10915,7 @@ window.REALTY_DATA = {
       "buildYear": 2002,
       "dealDate": "2026-08-06",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10876,7 +10928,7 @@ window.REALTY_DATA = {
       "buildYear": 2003,
       "dealDate": "2026-08-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10889,7 +10941,7 @@ window.REALTY_DATA = {
       "buildYear": 2023,
       "dealDate": "2026-08-05",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10902,7 +10954,7 @@ window.REALTY_DATA = {
       "buildYear": 2024,
       "dealDate": "2026-08-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10915,7 +10967,7 @@ window.REALTY_DATA = {
       "buildYear": 1999,
       "dealDate": "2026-08-04",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10928,7 +10980,7 @@ window.REALTY_DATA = {
       "buildYear": 2007,
       "dealDate": "2026-08-03",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10941,7 +10993,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -10954,7 +11006,7 @@ window.REALTY_DATA = {
       "buildYear": 1992,
       "dealDate": "2026-08-01",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "평촌",
@@ -13268,7 +13320,7 @@ window.REALTY_DATA = {
       "buildYear": 2008,
       "dealDate": "2026-11-20",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "과천",
@@ -13910,24 +13962,24 @@ window.REALTY_DATA = {
   ],
   "jeonse": {
     "분당": {
-      "ratioPct": 40.4,
+      "ratioPct": 40.6,
       "jeonseManwon": 76825,
-      "saleManwon": 190000,
-      "count": 1086
+      "saleManwon": 189250,
+      "count": 1096
     },
     "평촌": {
-      "ratioPct": 57.9,
+      "ratioPct": 58.1,
       "jeonseManwon": 56600,
-      "saleManwon": 97750,
-      "count": 905
+      "saleManwon": 97500,
+      "count": 915
     },
     "과천": {
       "ratioPct": 41.0,
       "jeonseManwon": 100000,
       "saleManwon": 243750,
-      "count": 258
+      "count": 263
     }
   },
   "watch": [],
-  "newCount": 404
+  "newCount": 4
 };
