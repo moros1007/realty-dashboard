@@ -1,12 +1,12 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2026-12-23 12:42",
-  "weekLabel": "2026년 12월 23일",
+  "generatedAt": "2026-12-24 12:07",
+  "weekLabel": "2026년 12월 24일",
   "capEok": 5.0,
-  "dataUpdated": "2026-12-23 12:42",
+  "dataUpdated": "2026-12-24 12:07",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
-  "byeollaeFit": 8,
+  "byeollaeFit": 9,
   "picks": [
     {
       "region": "남양주",
@@ -20,6 +20,21 @@ window.CHEONHO_WEEKLY = {
       "gapEok": -0.2,
       "st": "다산역",
       "min": 15,
+      "terr": "평지",
+      "strategy": "전세끼고"
+    },
+    {
+      "region": "남양주",
+      "apt": "유승한내들",
+      "umd": "별내동",
+      "areaM2": 84.26,
+      "floor": 23,
+      "buildYear": 2014,
+      "priceEok": 4.1,
+      "jeonseEok": 4.5,
+      "gapEok": -0.4,
+      "st": "별내역",
+      "min": 18,
       "terr": "평지",
       "strategy": "전세끼고"
     },
@@ -112,21 +127,6 @@ window.CHEONHO_WEEKLY = {
       "min": 12,
       "terr": "평지",
       "strategy": "전세끼고"
-    },
-    {
-      "region": "남양주",
-      "apt": "제일",
-      "umd": "다산동",
-      "areaM2": 65.22,
-      "floor": 2,
-      "buildYear": 1988,
-      "priceEok": 4.2,
-      "jeonseEok": 1.5,
-      "gapEok": 2.7,
-      "st": "다산역",
-      "min": 15,
-      "terr": "평지",
-      "strategy": "전세끼고"
     }
   ],
   "liveIn": [
@@ -161,16 +161,16 @@ window.CHEONHO_WEEKLY = {
       "regulated": false,
       "saleMedEok": 8.0,
       "gapMedEok": 3.2,
-      "gapFit": 18,
-      "count": 700
+      "gapFit": 19,
+      "count": 707
     },
     {
       "group": "강동",
       "regulated": true,
       "saleMedEok": 14.2,
-      "gapMedEok": 8.6,
+      "gapMedEok": 8.7,
       "gapFit": 4,
-      "count": 453
+      "count": 456
     },
     {
       "group": "송파",
@@ -178,15 +178,15 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 20.0,
       "gapMedEok": 12.6,
       "gapFit": 1,
-      "count": 457
+      "count": 459
     },
     {
       "group": "성남",
       "regulated": true,
       "saleMedEok": 10.5,
-      "gapMedEok": 5.1,
+      "gapMedEok": 5.2,
       "gapFit": 19,
-      "count": 484
+      "count": 491
     },
     {
       "group": "분당",
@@ -194,7 +194,7 @@ window.CHEONHO_WEEKLY = {
       "saleMedEok": 16.0,
       "gapMedEok": 9.9,
       "gapFit": 0,
-      "count": 511
+      "count": 525
     }
   ]
 };
