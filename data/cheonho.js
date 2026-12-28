@@ -1,13 +1,13 @@
 /* 자동 생성 — 직접 수정 금지. 'ⓢ 천호 역세권 업데이트.bat' 실행 시 갱신됩니다. */
 window.CHEONHO_DATA = {
   "isSample": false,
-  "updatedAt": "2026-12-27 11:07",
+  "updatedAt": "2026-12-28 11:32",
   "anchor": "천호역(5·8호선)",
   "config": {
-    "areaMin": 45.0,
     "capEok": 5.0,
+    "monthsBack": 4,
     "areaMax": 90.0,
-    "monthsBack": 4
+    "areaMin": 45.0
   },
   "items": [
     {
