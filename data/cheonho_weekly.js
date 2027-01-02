@@ -1,9 +1,9 @@
 /* 자동 생성 — '⑦ 주간 카톡 요약 보내기.bat' 실행 시 갱신 */
 window.CHEONHO_WEEKLY = {
-  "generatedAt": "2027-01-01 12:26",
-  "weekLabel": "2027년 1월 1일",
+  "generatedAt": "2027-01-02 12:05",
+  "weekLabel": "2027년 1월 2일",
   "capEok": 5.0,
-  "dataUpdated": "2027-01-01 12:26",
+  "dataUpdated": "2027-01-02 12:05",
   "shareUrl": "https://moros1007.github.io/realty-dashboard/cheonho_weekly.html",
   "fullUrl": "https://moros1007.github.io/realty-dashboard/",
   "byeollaeFit": 7,
