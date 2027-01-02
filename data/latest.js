@@ -1,13 +1,15 @@
 /* 자동 생성 파일 — 직접 수정하지 마세요. '① 시세 업데이트.bat' 실행 시 갱신됩니다. */
 window.REALTY_DATA = {
   "isSample": false,
-  "updatedAt": "2027-01-01 12:15",
+  "updatedAt": "2027-01-02 11:55",
   "config": {
     "areaMax": 102.0,
-    "areaMin": 80.0,
-    "priceMaxEok": 16
+    "priceMaxEok": 16,
+    "areaMin": 80.0
   },
   "myHome": {
+    "addr": "성남시 수정구 신흥동",
+    "label": "산성역자이푸르지오",
     "items": [
       {
         "region": "산성역자이푸르지오",
@@ -585,9 +587,7 @@ window.REALTY_DATA = {
         "dealDate": "2026-08-01",
         "dealType": "중개거래"
       }
-    ],
-    "label": "산성역자이푸르지오",
-    "addr": "성남시 수정구 신흥동"
+    ]
   },
   "items": [
     {
@@ -627,7 +627,7 @@ window.REALTY_DATA = {
       "buildYear": 2009,
       "dealDate": "2026-12-23",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1342,7 +1342,7 @@ window.REALTY_DATA = {
       "buildYear": 1991,
       "dealDate": "2026-11-26",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -1719,7 +1719,7 @@ window.REALTY_DATA = {
       "buildYear": 1994,
       "dealDate": "2026-11-09",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "분당",
@@ -9857,7 +9857,7 @@ window.REALTY_DATA = {
       "buildYear": 2021,
       "dealDate": "2026-12-11",
       "dealType": "중개거래",
-      "isNew": true
+      "isNew": false
     },
     {
       "region": "과천",
@@ -10458,26 +10458,7 @@ window.REALTY_DATA = {
       "isNew": false
     }
   ],
-  "jeonse": {
-    "분당": {
-      "ratioPct": 41.1,
-      "jeonseManwon": 78000,
-      "saleManwon": 190000,
-      "count": 1005
-    },
-    "평촌": {
-      "ratioPct": 57.8,
-      "jeonseManwon": 57500,
-      "saleManwon": 99500,
-      "count": 797
-    },
-    "과천": {
-      "ratioPct": 41.7,
-      "jeonseManwon": 100000,
-      "saleManwon": 240000,
-      "count": 243
-    }
-  },
+  "jeonse": {},
   "watch": [],
-  "newCount": 4
+  "newCount": 0
 };
